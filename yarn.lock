@@ -5,511 +5,383 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@allurereport/aql@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/aql@npm:3.16.0"
-  checksum: 10c0/41ed340272e777934a8502a088338bcb4c0f5d4a1559c91075522381cef17209c15e9cc63e6851454be9acf2b97ba9195d443935a85cc7d66e4e975d70d82b77
+"@allurereport/aql@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/aql@npm:3.33.0"
+  checksum: 10c0/303c76c467b8208337723a8307c0e87c99f2ee595060dc5a2ab0bf95a677b966a80231d5f5e736be44dbd7b1d1b69c23b9e779a556a61f2cc62adcddce551269
   languageName: node
   linkType: hard
 
-"@allurereport/charts-api@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/charts-api@npm:3.16.0"
+"@allurereport/charts-api@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/charts-api@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
     d3-shape: "npm:^3.2.0"
-  checksum: 10c0/0fb1b70d9483139170a3ddcbd80e8d67f8f7e5ef978ba452207ef172b29a89425d4745c7f260c3bab627aee2b76fe6c7fa91d945b3546950fe51c1e5ef032262
+  checksum: 10c0/d470dc843cf49d8f4dd9bbe9574fb51b885a77be3d972d5eace79182fd614c2256cce6f7ab83a905debafffb333795fbf40d7c563b7737c91a9d5188bc8c3abc
   languageName: node
   linkType: hard
 
-"@allurereport/ci@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/ci@npm:3.16.0"
+"@allurereport/ci@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/ci@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-  checksum: 10c0/23cff9332f0417a4cf49d24530ac06fdca926f2b3c432647c5494428c7abee0e75eee2bc685e0fd0cda51a6a3389a840aee002f9d19597f827c5f6a52aed1c88
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    axios: "npm:^1.20.0"
+    glob: "npm:^13.0.6"
+  checksum: 10c0/d43bacc3d409c6f383339b47e726f8ce6bb3427701379aa3fc1aba3d3ac0657ef2b6a41e87288ff09d8d71adc9e83e4c6c05b36f6cf090f5288735cd2bf539fb
   languageName: node
   linkType: hard
 
-"@allurereport/cli-commons@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/cli-commons@npm:3.16.0"
+"@allurereport/cli-commons@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/cli-commons@npm:3.33.0"
   dependencies:
     lodash.debounce: "npm:^4.0.8"
-  checksum: 10c0/aac9d4ca8e7683f338b3177f3222ef3ce45c39b74b89aaa24e93a29d91f7670e5ddc167a7cc97b1c3a9540504a20791a979606250ee45ce8903d17f4aa8e85fe
+    yoctocolors: "npm:^2.2.0"
+  checksum: 10c0/7b76cff1c9b865643bf601bc841075af350e417e952f15387f2394679a7f83c48a3be11c8e2ab5da3701170f89e4f0975459de721745256e4618d644ae8c64e4
   languageName: node
   linkType: hard
 
-"@allurereport/core-api@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/core-api@npm:3.16.0"
+"@allurereport/core-api@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/core-api@npm:3.33.0"
   dependencies:
+    "@marcbachmann/cel-js": "npm:^8.0.0"
     d3-shape: "npm:^3.2.0"
-  checksum: 10c0/c7700e5025d64ace1696a7f5a0df4b41d2d160629ee9f50294a7ba4e44691b82b8171478540eb24f3d1fea434b23ba38b4a61c7f4ddb795900ca530fe60606dc
+  checksum: 10c0/fe38ce81798780553a50deeaef00feeb4c4205f414c157a3ab6d3101685e932b08d1677c640cbbc49fd02a23168cff6aca06fbd31cf8fc7b3f4a85272c3abadd
   languageName: node
   linkType: hard
 
-"@allurereport/core@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/core@npm:3.16.0"
+"@allurereport/core@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/core@npm:3.33.0"
   dependencies:
-    "@allurereport/ci": "npm:3.16.0"
-    "@allurereport/cli-commons": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-agent": "npm:3.16.0"
-    "@allurereport/plugin-allure2": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/plugin-awesome": "npm:3.16.0"
-    "@allurereport/plugin-classic": "npm:3.16.0"
-    "@allurereport/plugin-csv": "npm:3.16.0"
-    "@allurereport/plugin-dashboard": "npm:3.16.0"
-    "@allurereport/plugin-jira": "npm:3.16.0"
-    "@allurereport/plugin-log": "npm:3.16.0"
-    "@allurereport/plugin-progress": "npm:3.16.0"
-    "@allurereport/plugin-slack": "npm:3.16.0"
-    "@allurereport/plugin-testops": "npm:3.16.0"
-    "@allurereport/plugin-testplan": "npm:3.16.0"
-    "@allurereport/reader": "npm:3.16.0"
-    "@allurereport/reader-api": "npm:3.16.0"
-    "@allurereport/service": "npm:3.16.0"
-    "@allurereport/summary": "npm:3.16.0"
+    "@allurereport/ci": "npm:3.33.0"
+    "@allurereport/cli-commons": "npm:3.33.0"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-agent": "npm:3.33.0"
+    "@allurereport/plugin-allure2": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    "@allurereport/plugin-awesome": "npm:3.33.0"
+    "@allurereport/plugin-classic": "npm:3.33.0"
+    "@allurereport/plugin-csv": "npm:3.33.0"
+    "@allurereport/plugin-dashboard": "npm:3.33.0"
+    "@allurereport/plugin-jira": "npm:3.33.0"
+    "@allurereport/plugin-log": "npm:3.33.0"
+    "@allurereport/plugin-metrics": "npm:3.33.0"
+    "@allurereport/plugin-progress": "npm:3.33.0"
+    "@allurereport/plugin-slack": "npm:3.33.0"
+    "@allurereport/plugin-testops": "npm:3.33.0"
+    "@allurereport/plugin-testplan": "npm:3.33.0"
+    "@allurereport/plugin-xray": "npm:3.33.0"
+    "@allurereport/reader": "npm:3.33.0"
+    "@allurereport/reader-api": "npm:3.33.0"
+    "@allurereport/service": "npm:3.33.0"
+    "@allurereport/summary": "npm:3.33.0"
     glob: "npm:^13.0.6"
-    handlebars: "npm:^4.7.9"
-    jiti: "npm:^2.5.1"
+    handlebars: "npm:^4.7.10"
     node-stream-zip: "npm:^1.15.0"
-    p-limit: "npm:^7.3.0"
-    yaml: "npm:^2.8.3"
-    yoctocolors: "npm:^2.1.2"
+    p-limit: "npm:^7.3.3"
+    yaml: "npm:^2.9.1"
+    yoctocolors: "npm:^2.2.0"
     zip-stream: "npm:^7.0.5"
-  checksum: 10c0/aa95be5db13e0f0d550735268a4f0818087d574375e431a2cf10900c93a151b2eb80c5158d69a37afddad5c5d4b4f103215833d3fb634482246ee6e9c3feb39a
+  checksum: 10c0/6716edcd8ac5c8de430e15d6027fbba94e198f7b884e19cd5a5bcc16d2f8ed0e4914532c19b027efafea2e0bb06626cb342f47b810ed004856c8475c687551d1
   languageName: node
   linkType: hard
 
-"@allurereport/directory-watcher@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/directory-watcher@npm:3.16.0"
+"@allurereport/directory-watcher@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/directory-watcher@npm:3.33.0"
   dependencies:
     chokidar: "npm:^5.0.0"
-  checksum: 10c0/6d3e550b7f7ff750909ddbc6e1266ba3d26fa4c5bdaa454aa4a0d0520400b590f676daa10f10d83cb634dfd27f465b81bd9909ea5b85615a8f76ac8cdf4c4a4d
+  checksum: 10c0/ea8c6e2e49a2d0ff40a48753a65f8d0fd5eabb48aadf6fc5474983c517f4a8a6a526c68535cb2370f21bd52dc370efea2672f8cf4d6db24dcb457b1a26e3f776
   languageName: node
   linkType: hard
 
-"@allurereport/git@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/git@npm:3.16.0"
+"@allurereport/git@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/git@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-  checksum: 10c0/6784973df0796980e6f8c025fc2cf677f62db107dbc3901536cc837c52b30d01c1d19c6c6a6bfe513390fa5c0d69035b3081d02e4c5c6544166d03c5744f2c38
+    "@allurereport/core-api": "npm:3.33.0"
+  checksum: 10c0/ab1d8fc99388f8d1e1cc85839684beec06aa6d3837d5ed9d1870a9da7e4fe9abc27ab32604e1b4176650d0768eaa0b0d3a63d93c5b21bdd6f5553078544aa3f2
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-agent@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-agent@npm:3.16.0"
+"@allurereport/plugin-agent@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-agent@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    yaml: "npm:^2.8.1"
-  checksum: 10c0/ae01090748809cf27e6d39452a61d38ab22bd5d69ed8611a9be1d9eebe8c8c3138e39fdf144ded3e2dd5223cb22d8527c75312fcbd87dbf5cbfd31fa625efb10
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    yaml: "npm:^2.9.1"
+  checksum: 10c0/41ed4e7c9e5787820c1f47e826fc8aaeae075d370a4803b052cff44698845e3500690c400631f70ba2602bf468c7e24e259bccb87db32b58a5118e1259fdfcfc
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-allure2@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-allure2@npm:3.16.0"
+"@allurereport/plugin-allure2@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-allure2@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    find-up: "npm:^8.0.0"
-    handlebars: "npm:^4.7.9"
-  checksum: 10c0/6535ff6686f74d4e35b950745e6c1bae68399cd2b91d1b1ba208c3551c5825a17032533485917b6a1c0f770f66482b000ae259d4d4edf22970d1c434e6d5fa18
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    handlebars: "npm:^4.7.10"
+  checksum: 10c0/d46acd7c87e6f0e2b7dc4641edf891447a63a90a95b4dced7b207046a158a4a8a128e9bc2347dab4fbbc4160a171408f6b81e225a9083a05354236a35927b1d6
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-api@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-api@npm:3.16.0"
+"@allurereport/plugin-api@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-api@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-  checksum: 10c0/953b993635c94b3c85715bb9c54fdcd1f63bdd41c46ab8b0fa7b06c76886578949ec6e5a065ab461e27cd774fa73ed86a2510df5d22de685f29c0e699c85dab2
+    "@allurereport/core-api": "npm:3.33.0"
+    tar-stream: "npm:3.1.7"
+  checksum: 10c0/946ba47043ccba2e1736ec4593a609d5c475b26f84f54fa153d96333a1ffa68dfc26c606e4adfd0677ff64edd45544a65006d8d97c4a71aeb37bbdddeb14f904
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-awesome@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-awesome@npm:3.16.0"
+"@allurereport/plugin-awesome@file:./vendor/allure/allurereport-plugin-awesome-3.33.0.tgz::locator=allure3-demo%40workspace%3A.":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-awesome@file:./vendor/allure/allurereport-plugin-awesome-3.33.0.tgz#./vendor/allure/allurereport-plugin-awesome-3.33.0.tgz::hash=130ced&locator=allure3-demo%40workspace%3A."
   dependencies:
-    "@allurereport/charts-api": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/web-awesome": "npm:3.16.0"
-    "@allurereport/web-commons": "npm:3.16.0"
+    "@allurereport/charts-api": "npm:3.33.0"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/git": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    "@allurereport/web-commons": "npm:3.33.0"
     d3-shape: "npm:^3.2.0"
-    handlebars: "npm:^4.7.9"
-    markdown-it: "npm:^14.2.0"
-  checksum: 10c0/1640293a7d8a63875bc0fbcabf306cb8dd4d92dbd439ba2b651a6c16326842e4471afb00bbce1f1f5c2044153cf0ed51b736f34c291e4b2df0e2d3dd1f3aa08e
+    handlebars: "npm:^4.7.10"
+    markdown-it: "npm:^15.0.3"
+  checksum: 10c0/7215287c138a62cd0555d1d7897a2bfbedd21729dbf45a8fe1f3f6c4fdd60cb274dfc6d9a1b202a031b1f292e5e1deb4bf297a7e1b5a3d8de673f4dee9a5c798
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-classic@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-classic@npm:3.16.0"
+"@allurereport/plugin-classic@file:./vendor/allure/allurereport-plugin-classic-3.33.0.tgz::locator=allure3-demo%40workspace%3A.":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-classic@file:./vendor/allure/allurereport-plugin-classic-3.33.0.tgz#./vendor/allure/allurereport-plugin-classic-3.33.0.tgz::hash=dd9b56&locator=allure3-demo%40workspace%3A."
   dependencies:
-    "@allurereport/charts-api": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/web-awesome": "npm:3.16.0"
-    "@allurereport/web-classic": "npm:3.16.0"
-    "@allurereport/web-commons": "npm:3.16.0"
+    "@allurereport/charts-api": "npm:3.33.0"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    "@allurereport/web-commons": "npm:3.33.0"
     d3-shape: "npm:^3.2.0"
-    handlebars: "npm:^4.7.9"
-    markdown-it: "npm:^14.2.0"
-  checksum: 10c0/dd4580893d284f1132858e5800667ec23552703728257414a4827ee7496de460060f7e0f42c7cd726e3fed90e0a9da2eff00b7dfcf050cb77ec3daf2e0e38059
+    handlebars: "npm:^4.7.10"
+    markdown-it: "npm:^15.0.3"
+  checksum: 10c0/146e2fbdc97229949170cf723b0d6c64d53b8ba837ba714e7c1d400f193ec54b0c4ddc970307ed3fd333a8ed739f8a369230c43bebed77db8d7d915c156af31d
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-csv@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-csv@npm:3.16.0"
+"@allurereport/plugin-csv@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-csv@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-  checksum: 10c0/6c7251b391cb4e9c17d2ae19f9056fb1bf88bc27d53716a1cf326e52bd71fcc5c5fc6eb675bacbd53d644098699273c83d1f1fce611131b0759891e26aca314c
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    "@marcbachmann/cel-js": "npm:^8.0.0"
+  checksum: 10c0/e6ad6fdf34803190460cea2a9bbe0956e7430d6bd9326997afd9be2b2d8906932cab4f0e29a51264b38ad281b162d985a49eb37329f50c8f74279b414824cf36
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-dashboard@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-dashboard@npm:3.16.0"
+"@allurereport/plugin-dashboard@file:./vendor/allure/allurereport-plugin-dashboard-3.33.0.tgz::locator=allure3-demo%40workspace%3A.":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-dashboard@file:./vendor/allure/allurereport-plugin-dashboard-3.33.0.tgz#./vendor/allure/allurereport-plugin-dashboard-3.33.0.tgz::hash=b9d01f&locator=allure3-demo%40workspace%3A."
   dependencies:
-    "@allurereport/charts-api": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/web-commons": "npm:3.16.0"
-    "@allurereport/web-dashboard": "npm:3.16.0"
+    "@allurereport/charts-api": "npm:3.33.0"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    "@allurereport/web-commons": "npm:3.33.0"
     d3-shape: "npm:^3.2.0"
-    handlebars: "npm:^4.7.9"
-  checksum: 10c0/12b2102a02ddb9dd31b0f688e02c13494e1616a28056f8c2b7f4f6cea206c0025c29e5c4b6573e121ee2b75bbf70c84f710033597f3b0d53ebf2d42c4c6c2335
+    handlebars: "npm:^4.7.10"
+  checksum: 10c0/38c3efd086314767d4878000031fca75455f6fac720fb3c049a9788e833ce941be30843cc97c4dbf08388c16d1f980402d9a241a40db69d5bc206868da3178ba
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-jira@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-jira@npm:3.16.0"
+"@allurereport/plugin-jira@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-jira@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    axios: "npm:^1.18.1"
-  checksum: 10c0/3b1b3b39613e01502c1cf5cbcd32310a8ddae4a9c385850301a015d495feb51ddc37cc4fba5bed1e4fb8dcdcf13c27c6b6fa202fb5a236b68462521ed41c8ece
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    axios: "npm:^1.20.0"
+  checksum: 10c0/55e367033303a721b0d7deded3dadfb7d3a98b4df0bfe66c9876dd5fd4ba32b83dac0b776c9561ce6d823c56464fc91e418932bdd9876165cb18c186e27cb7d4
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-log@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-log@npm:3.16.0"
+"@allurereport/plugin-log@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-log@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    yoctocolors: "npm:^2.1.2"
-  checksum: 10c0/f50f8438cee0915c2b6dd3b3150db374dc37829ad1c8dc0d262d3786a1cb99b5be1fd669af6d2c83ed0d99bb9a7e46ce13748ad7f6acf56018b18fe75753dec7
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    yoctocolors: "npm:^2.2.0"
+  checksum: 10c0/e377d93f880ea8d6249236dfed46bb187e2aa3cd142a5d1e19893194255755c178498067595444995ec12359fb81fb66acbafa5b48bacdb9a65fdc1db4457170
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-progress@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-progress@npm:3.16.0"
+"@allurereport/plugin-metrics@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-metrics@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    yoctocolors: "npm:^2.1.2"
-  checksum: 10c0/b15352029b9ac11ae8c02b6d4c8e109cab13b42527e67af11cfe291df20c51f108c41eba023be0f2e1a38604fd34c64162c99e6fc33c044cdefcda74eb2edc3d
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+  checksum: 10c0/c5c328476eadab0e03cb46aa7c44e12ca5efc1b3acd24ddf97a93aa989de3d63d47fdebea8e44694f4f3f12ceaee66962ac975940901c62973838253a691585b
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-server-reload@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-server-reload@npm:3.16.0"
+"@allurereport/plugin-progress@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-progress@npm:3.33.0"
   dependencies:
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/static-server": "npm:3.16.0"
-  checksum: 10c0/1eb98dafc10389e81c4929b9cd220e32d425dc0c8e7f92480a715da8c9350b124b07ef89e5221c34dea20d34828a353817f8752602ea03338f58ce647c4453a0
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    yoctocolors: "npm:^2.2.0"
+  checksum: 10c0/7cdb2788cd641bf4e63fbaafce2055a851d7f75f704e82ff424e35f0ad7dab0c4b08698fcb9d6ee17119572f111847755b31c968032806e1b0dccaab1ef9eb17
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-slack@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-slack@npm:3.16.0"
+"@allurereport/plugin-server-reload@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-server-reload@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-  checksum: 10c0/6f9978ad7c55763b4708f8acb458611b7e18d384e3e27b9b9da116c3e36b36bac82b7e3998403b9333dc8159ce13ad098901dbd9e32f39d1c04da842cc16356a
+    "@allurereport/plugin-api": "npm:3.33.0"
+    "@allurereport/static-server": "npm:3.33.0"
+  checksum: 10c0/beb3870917e9d6599a65d809b42fc472069c50a752b2562fc9a67afda2df555b7b9276ace38bb92c2a880ffaa2552dd62bfa9178b287d8a776624755ed2af26f
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-testops@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-testops@npm:3.16.0"
+"@allurereport/plugin-slack@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-slack@npm:3.33.0"
   dependencies:
-    "@allurereport/ci": "npm:3.16.0"
-    "@allurereport/cli-commons": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/git": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/reader-api": "npm:3.16.0"
-    "@allurereport/service": "npm:3.16.0"
-    axios: "npm:^1.18.1"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+  checksum: 10c0/464cff816e0f7be68c7e0ec28b2d2c1ffa4b5662919a1e9c5a764bed187a993c1832ba78ad76b9ebf1ec5a2958e69c05755b8c01dac3e0a89bf16847262d57ec
+  languageName: node
+  linkType: hard
+
+"@allurereport/plugin-testops@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-testops@npm:3.33.0"
+  dependencies:
+    "@allurereport/ci": "npm:3.33.0"
+    "@allurereport/cli-commons": "npm:3.33.0"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/git": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    "@allurereport/reader-api": "npm:3.33.0"
+    "@allurereport/service": "npm:3.33.0"
+    axios: "npm:^1.20.0"
     form-data: "npm:^4.0.6"
     lodash-es: "npm:^4.18.1"
-    p-limit: "npm:^7.3.0"
-    yoctocolors: "npm:^2"
-  checksum: 10c0/e716f88f3d98c86d1df7ae056b8a6899a782e235a2ac176a743681c9299d963ef1e2c3d9c20a8dfaaccb1d39283e745afbbde86c3f43af1d1aa98a471966964f
+    p-limit: "npm:^7.3.3"
+    yoctocolors: "npm:^2.2.0"
+  checksum: 10c0/c65ff0e4ad9f20a206c6b649f98ff2dae730383bd612ba1ba7afcaa98a39a0b3f7d8af52d8dcde5b3bb7b2d72e6d27c39592aca5aa4827c7f6f1a828ab492207
   languageName: node
   linkType: hard
 
-"@allurereport/plugin-testplan@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/plugin-testplan@npm:3.16.0"
+"@allurereport/plugin-testplan@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-testplan@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-  checksum: 10c0/48f5c882d05859bb371189cbd960d7c2db1f30cbacd08d152b8eee9ef83c5d58681d00d1c7bd32525408c9324f24da3b18176692c95e8247fe3626ce0cd9766e
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+  checksum: 10c0/3a15fb03fd5a43a9d5614df727983a21d367cbc0cf27dab2594d87de566756f6ce7b69b082e7996b6019cdf896aacae52c3859fc06a6b53aef5ee56d519caeb6
   languageName: node
   linkType: hard
 
-"@allurereport/reader-api@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/reader-api@npm:3.16.0"
+"@allurereport/plugin-xray@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/plugin-xray@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    mime-types: "npm:^2.1.35"
-  checksum: 10c0/b89fd470905ec0a476f0fe68cddba0c439481c309ef8e6c4de398c611814954c83149af30566d229cbc3501a1f3d4c424ae3cc30b14ffe4f0d3a5f96a67e8664
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    axios: "npm:^1.20.0"
+  checksum: 10c0/a7ee2ae73c1eacf9276fce4ee95753affab5e9185dc0e8ca9e5d3b633b420aa138a5931f8b7d0195ae9f5473bb0edee81b61b59d33e6377a9f40a0d97855b2bc
   languageName: node
   linkType: hard
 
-"@allurereport/reader@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/reader@npm:3.16.0"
+"@allurereport/reader-api@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/reader-api@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/reader-api": "npm:3.16.0"
-    fast-xml-parser: "npm:^5.7.0"
-  checksum: 10c0/428d10c7092a3261a3e94746ec60cbc50a9fccd21921ce5b1a66c71dddf250e60dc044c790ee23246be35234082f5b8579335bab8c9194947a638a7441783d3a
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    mime-types: "npm:^3.0.2"
+  checksum: 10c0/8486642174d54238276568ca469e78542a609636d51a2509211504252a589aa90c48c9bfaf289121dac3bd737011803698ecb2b9c46e07293932eb87fc0cf7cb
   languageName: node
   linkType: hard
 
-"@allurereport/service@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/service@npm:3.16.0"
+"@allurereport/reader@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/reader@npm:3.33.0"
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    axios: "npm:^1.18.1"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    "@allurereport/reader-api": "npm:3.33.0"
+    fast-xml-parser: "npm:^5.11.1"
+  checksum: 10c0/5b64efd28e92c7093ccc16b2b8b6eaddcd69260751277e92249a67a00f51724b7936c206d636d2faf7f2b77133bac3c85b10cae35210c4e78aaf65af8fe4e01d
+  languageName: node
+  linkType: hard
+
+"@allurereport/service@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/service@npm:3.33.0"
+  dependencies:
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    axios: "npm:^1.20.0"
     open: "npm:^11.0.0"
-  checksum: 10c0/2cd571360c9acc45f1de7f06c5654b73d6ba54b2bddce141808bd66a7e76ad3ec15ea8056a1c6c22e8c371ec14372ec7f82c8d2f7be7abcfd0fed94c1a335cd5
+  checksum: 10c0/f65f36f6cbb1cd3b68ba9df9b70fff8c69233833e28e498f225731f3c133b8a04d4b1111316717f9692b1a3bf3870c88dbb79514db3b9bee1f55885bafa671bb
   languageName: node
   linkType: hard
 
-"@allurereport/static-server@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/static-server@npm:3.16.0"
+"@allurereport/static-server@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/static-server@npm:3.33.0"
   dependencies:
-    "@allurereport/directory-watcher": "npm:3.16.0"
+    "@allurereport/directory-watcher": "npm:3.33.0"
     open: "npm:^11.0.0"
-  checksum: 10c0/5fd5334632c80b33aea565dd25c15bf1b6d397b00f387cf80296484d8b29adda2d9dfc0768bfe1478ea4c6205dea2d52ae0941761d43c8bbb83fdfa75a4cda72
+  checksum: 10c0/0a4ad037e501aa3295e1f8fb834301ce844172b305377a9cb360102596e4165e4e28b23881eac56482f92daba968024652f83d311570ea6079888c0cedb33bd0
   languageName: node
   linkType: hard
 
-"@allurereport/summary@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/summary@npm:3.16.0"
+"@allurereport/summary@file:./vendor/allure/allurereport-summary-3.33.0.tgz::locator=allure3-demo%40workspace%3A.":
+  version: 3.33.0
+  resolution: "@allurereport/summary@file:./vendor/allure/allurereport-summary-3.33.0.tgz#./vendor/allure/allurereport-summary-3.33.0.tgz::hash=9ed10f&locator=allure3-demo%40workspace%3A."
   dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/web-summary": "npm:3.16.0"
-    handlebars: "npm:^4.7.9"
-  checksum: 10c0/b86c29aa11e25b8f7da7cd2752ed8f12fa66c2f7898d89bcd7a4279904d7cec328d65d1aad5241cea788cedbe2b936a84d7842a8213a2261ad80856f941b6826
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    handlebars: "npm:^4.7.10"
+  checksum: 10c0/036a5c02282cc9e1e6fb77c55a6046619fe4232a62a1c8b2611f324fdfe9b9a4540d21f87a6a5379a3888c114c53bd3eacdfc99f60fc2d7b8a46fdc8d12c53a0
   languageName: node
   linkType: hard
 
-"@allurereport/web-awesome@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/web-awesome@npm:3.16.0"
+"@allurereport/web-commons@npm:3.33.0":
+  version: 3.33.0
+  resolution: "@allurereport/web-commons@npm:3.33.0"
   dependencies:
-    "@allurereport/charts-api": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/web-commons": "npm:3.16.0"
-    "@allurereport/web-components": "npm:3.16.0"
-    "@preact/signals": "npm:^2.6.1"
-    clsx: "npm:^2.1.1"
-    d3-shape: "npm:^3.2.0"
-    i18next: "npm:^24.0.2"
-    md5: "npm:^2.3.0"
-    minisearch: "npm:^7.2.0"
-    preact: "npm:^10.28.2"
-    prismjs: "npm:^1.30.0"
-  checksum: 10c0/1d4fe3502e7be2eede3f1f8ab7d19ae75433813ba57c70fe1578dc7e8564c30278630077e049f65ff63fcf3391430302e03dd3aaca052969549757664db9f798
-  languageName: node
-  linkType: hard
-
-"@allurereport/web-classic@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/web-classic@npm:3.16.0"
-  dependencies:
-    "@allurereport/charts-api": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/web-commons": "npm:3.16.0"
-    "@allurereport/web-components": "npm:3.16.0"
-    "@preact/signals": "npm:^2.6.1"
-    clsx: "npm:^2.1.1"
-    d3-shape: "npm:^3.2.0"
-    i18next: "npm:^24.0.2"
-    md5: "npm:^2.3.0"
-    preact: "npm:^10.28.2"
-    prismjs: "npm:^1.30.0"
-    split.js: "npm:^1.6.5"
-  checksum: 10c0/888ec61bb2d6ca4f1ef3ab5836c9a982f93116728a10626a9591e7a5e6fb30f670522ec13aed7cfd59c91de98025c3683e9662338dc520fd09ff544dbda8a259
-  languageName: node
-  linkType: hard
-
-"@allurereport/web-commons@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/web-commons@npm:3.16.0"
-  dependencies:
-    "@allurereport/aql": "npm:3.16.0"
-    "@allurereport/charts-api": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
+    "@allurereport/aql": "npm:3.33.0"
+    "@allurereport/charts-api": "npm:3.33.0"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
     "@preact/signals": "npm:^2.6.1"
     "@preact/signals-core": "npm:^1.12.2"
     ansi-to-html: "npm:^0.7.2"
     d3-interpolate: "npm:^3.0.1"
     d3-scale: "npm:^4.0.2"
     d3-shape: "npm:^3.2.0"
-    dompurify: "npm:^3.4.0"
-    nanoid: "npm:^5.1.6"
-  checksum: 10c0/ef25b5cfbfd57154131bcde322a166031e642475cf2826a2b0d1fa4c4c93edd3f0c3cbac1282e928350bd683d871091de0e7fd8e3d88d0c45c99d8b468230be6
+    dompurify: "npm:^3.4.17"
+    nanoid: "npm:^6.0.2"
+  checksum: 10c0/4df29d99ffe478d72408b1b7fcc639c07307153085f3404e1409d3adc36191001d9ac7077379eaf858ad37e723e4da05d0d43c53c0ea6e732527d41a59796efa
   languageName: node
   linkType: hard
 
-"@allurereport/web-components@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/web-components@npm:3.16.0"
-  dependencies:
-    "@allurereport/charts-api": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/web-commons": "npm:3.16.0"
-    "@floating-ui/dom": "npm:^1.7.4"
-    "@nivo/bar": "npm:^0.99.0"
-    "@nivo/core": "npm:^0.99.0"
-    "@nivo/funnel": "npm:^0.99.0"
-    "@nivo/heatmap": "npm:^0.99.0"
-    "@nivo/line": "npm:^0.99.0"
-    "@nivo/pie": "npm:^0.99.0"
-    "@nivo/text": "npm:^0.99.0"
-    "@nivo/theming": "npm:^0.99.0"
-    "@nivo/tooltip": "npm:^0.99.0"
-    "@nivo/treemap": "npm:^0.99.0"
-    "@preact/compat": "npm:^18.3.1"
-    "@preact/signals": "npm:^2.6.1"
-    "@react-spring/web": "npm:^10.0.3"
-    clsx: "npm:^2.1.1"
-    d3-array: "npm:^3.2.4"
-    d3-axis: "npm:^3.0.0"
-    d3-brush: "npm:^3.0.0"
-    d3-format: "npm:^3.1.0"
-    d3-interpolate: "npm:^3.0.1"
-    d3-regression: "npm:^1.3.10"
-    d3-scale: "npm:^4.0.2"
-    d3-selection: "npm:^3.0.0"
-    d3-shape: "npm:^3.2.0"
-    d3-tip: "npm:^0.9.1"
-    d3-transition: "npm:^3.0.1"
-    lodash: "npm:^4.18.1"
-    markdown-it: "npm:^14.2.0"
-    preact: "npm:^10.28.2"
-    prismjs: "npm:^1.30.0"
-    react: "npm:@preact/compat@*"
-    react-dom: "npm:@preact/compat@*"
-    sortablejs: "npm:^1.15.7"
-    use-debounce: "npm:^10.0.6"
-  checksum: 10c0/a384c7682865e8dd3a726e51ac2ccabbb6fba783384bcc04c3079998afbbe485bfeb3a5502171c8dddcbbc62c70ac8a7c029814dfe3bbcf13bb49063dd7f6d7e
-  languageName: node
-  linkType: hard
-
-"@allurereport/web-dashboard@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/web-dashboard@npm:3.16.0"
-  dependencies:
-    "@allurereport/charts-api": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/web-commons": "npm:3.16.0"
-    "@allurereport/web-components": "npm:3.16.0"
-    "@preact/signals": "npm:^2.6.1"
-    clsx: "npm:^2.1.1"
-    i18next: "npm:^24.0.2"
-    preact: "npm:^10.28.2"
-  checksum: 10c0/c86a385241915ba40cd6d86b1cddad636ee183f1a1faf3be909aa38aeb8882dae08fc6d768e378371148f1703a02297afeefdac09041e3f99a6ab6c40899496e
-  languageName: node
-  linkType: hard
-
-"@allurereport/web-summary@npm:3.16.0":
-  version: 3.16.0
-  resolution: "@allurereport/web-summary@npm:3.16.0"
-  dependencies:
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/web-commons": "npm:3.16.0"
-    "@allurereport/web-components": "npm:3.16.0"
-    "@preact/signals": "npm:^2.6.1"
-    clsx: "npm:^2.1.1"
-    i18next: "npm:^24.0.2"
-    preact: "npm:^10.28.2"
-  checksum: 10c0/4cb85935bfc5ec0f6ca34ea4a62c13636d705d4cdc7fef61116a809760a95cdcf2ba2b410cb0341741251e0768b5b0ecaa694ffa5831cf375fbdce73a3148da5
-  languageName: node
-  linkType: hard
-
-"@babel/runtime@npm:^7.26.10":
-  version: 7.29.10
-  resolution: "@babel/runtime@npm:7.29.10"
-  checksum: 10c0/32f975da8e9c2cae6b33e1a477f8fe8bbff6722c982b5ce35f99affaf3a7a1b612c8272b43afa0e51d3000928d6f3ba38f9296301115db5640264907c027b0cd
-  languageName: node
-  linkType: hard
-
-"@floating-ui/core@npm:^1.8.0":
-  version: 1.8.0
-  resolution: "@floating-ui/core@npm:1.8.0"
-  dependencies:
-    "@floating-ui/utils": "npm:^0.2.12"
-  checksum: 10c0/cece958f6fab0f8cd7740cd57988c4f8bc5356dca39dd4c093433d44c91952c3a02c7a54d93d7ed6c078b6544d531a29f66621d2839c8bfbb4467dca6aed7df0
-  languageName: node
-  linkType: hard
-
-"@floating-ui/dom@npm:^1.7.4":
-  version: 1.8.0
-  resolution: "@floating-ui/dom@npm:1.8.0"
-  dependencies:
-    "@floating-ui/core": "npm:^1.8.0"
-    "@floating-ui/utils": "npm:^0.2.12"
-  checksum: 10c0/c32b2de7a596b69cfffa909c7028825e14f6319be1b45da529f8943c89fe16b75a49c214e800c87ded3f172353d3b99163d50072f11410488e756961b7b629cc
-  languageName: node
-  linkType: hard
-
-"@floating-ui/utils@npm:^0.2.12":
-  version: 0.2.12
-  resolution: "@floating-ui/utils@npm:0.2.12"
-  checksum: 10c0/bb910b90d56991a62011afaf5f8e0c4b7fb6dab69403f4dd17fbd6eb25560b28d533dff9791f270b4f459852e9006a1077b5d73cbedb5e34d9424afc6a828314
-  languageName: node
-  linkType: hard
-
-"@isaacs/fs-minipass@npm:^4.0.0":
-  version: 4.0.1
-  resolution: "@isaacs/fs-minipass@npm:4.0.1"
-  dependencies:
-    minipass: "npm:^7.0.4"
-  checksum: 10c0/c25b6dc1598790d5b55c0947a9b7d111cfa92594db5296c3b907e2f533c033666f692a3939eadac17b1c7c40d362d0b0635dc874cbfe3e70db7c2b07cc97a5d2
+"@isaacs/nonrecursive-glob-match@npm:^1.1.0":
+  version: 1.1.0
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.0"
+  checksum: 10c0/89f8535f3d8147649360de992f58fba2b0e97b687e18cdc16c5b34a6c52afff4f474d05c5a0b6411708614f368cf19c41b037d3a1c6c6821e02aee967d888e98
   languageName: node
   linkType: hard
 
@@ -520,326 +392,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nivo/annotations@npm:0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/annotations@npm:0.99.0"
-  dependencies:
-    "@nivo/colors": "npm:0.99.0"
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    lodash: "npm:^4.17.21"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/0aa6639fa60bf3aeb87e7e8b04150a2ad59413159fcad70e8706246ec3cdddf95b2f4f2af732e34faeffd3f894ce6c9a5ac4c60c0704f330fe8337a7657a36e2
+"@marcbachmann/cel-js@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "@marcbachmann/cel-js@npm:8.0.0"
+  bin:
+    cel-evaluate: bin/cel-evaluate.js
+  checksum: 10c0/31efee91d646d54a0c6945a647659ad422ee0e7d3c9ab2833c7e296c518ea841d2b01d04c7b6ec3404c6666ef5d6c41e4a0e26a852620accac6804dc926dabe4
   languageName: node
   linkType: hard
 
-"@nivo/arcs@npm:0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/arcs@npm:0.99.0"
-  dependencies:
-    "@nivo/colors": "npm:0.99.0"
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/text": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@react-spring/core": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@types/d3-shape": "npm:^3.1.6"
-    d3-shape: "npm:^3.2.0"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/443b9cf8673d2159dfff6e6caf12081c6f6d00fa66d7da700adcb31437d0b7e01bedf6cb1d994856e696d657599cb819bb8429664fb54dd19fdd6f2fdd3bb60e
-  languageName: node
-  linkType: hard
-
-"@nivo/axes@npm:0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/axes@npm:0.99.0"
-  dependencies:
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/scales": "npm:0.99.0"
-    "@nivo/text": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@types/d3-format": "npm:^1.4.1"
-    "@types/d3-time-format": "npm:^2.3.1"
-    d3-format: "npm:^1.4.4"
-    d3-time-format: "npm:^3.0.0"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/90e3f82c8dcea1db932a000e4df197f94b82444db8af37d1ee9bc40a6e36e8551f6c69bab46cae6061c9daffd787c1c5051e134014d941a05e6920979addca11
-  languageName: node
-  linkType: hard
-
-"@nivo/bar@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/bar@npm:0.99.0"
-  dependencies:
-    "@nivo/annotations": "npm:0.99.0"
-    "@nivo/axes": "npm:0.99.0"
-    "@nivo/canvas": "npm:0.99.0"
-    "@nivo/colors": "npm:0.99.0"
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/legends": "npm:0.99.0"
-    "@nivo/scales": "npm:0.99.0"
-    "@nivo/text": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@nivo/tooltip": "npm:0.99.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@types/d3-scale": "npm:^4.0.8"
-    "@types/d3-shape": "npm:^3.1.6"
-    d3-scale: "npm:^4.0.2"
-    d3-shape: "npm:^3.2.0"
-    lodash: "npm:^4.17.21"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/17860f18fed48b5c5d7a76e30b5be73481e810aa8bc417a5afc5c2350b1051ee7148bcd32f4444b6d8486839e9b9ffaa8c614b9a53d89196d4494703b0bd05c5
-  languageName: node
-  linkType: hard
-
-"@nivo/canvas@npm:0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/canvas@npm:0.99.0"
-  checksum: 10c0/530f074b3368328b9bbadefaa64f5bdaafd210edb0c1446beed749ff4fa9ac805eae44418c88501ac137724db2c685e293da9d38067ea8e7fe9fd1aa500279d9
-  languageName: node
-  linkType: hard
-
-"@nivo/colors@npm:0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/colors@npm:0.99.0"
-  dependencies:
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@types/d3-color": "npm:^3.0.0"
-    "@types/d3-scale": "npm:^4.0.8"
-    "@types/d3-scale-chromatic": "npm:^3.0.0"
-    d3-color: "npm:^3.1.0"
-    d3-scale: "npm:^4.0.2"
-    d3-scale-chromatic: "npm:^3.0.0"
-    lodash: "npm:^4.17.21"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/391976c8d52e3a6095f1f15e9666984271e9ff15359170f2b145f658c171c9e0e15ae80b994fbd7125fe46bee3ae2e25c99f75205f2c746446ab2542bf50c883
-  languageName: node
-  linkType: hard
-
-"@nivo/core@npm:0.99.0, @nivo/core@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/core@npm:0.99.0"
-  dependencies:
-    "@nivo/theming": "npm:0.99.0"
-    "@nivo/tooltip": "npm:0.99.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@types/d3-shape": "npm:^3.1.6"
-    d3-color: "npm:^3.1.0"
-    d3-format: "npm:^1.4.4"
-    d3-interpolate: "npm:^3.0.1"
-    d3-scale: "npm:^4.0.2"
-    d3-scale-chromatic: "npm:^3.0.0"
-    d3-shape: "npm:^3.2.0"
-    d3-time-format: "npm:^3.0.0"
-    lodash: "npm:^4.17.21"
-    react-virtualized-auto-sizer: "npm:^1.0.26"
-    use-debounce: "npm:^10.0.4"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/b12744a65ca6f07d663b4a72110a88bb4f53a2033a70ca37d5b4fec6e416bd509d9e339fa38e728c3e1eaa8b6d099c4dea1208209f67185ad8911f21487de0b0
-  languageName: node
-  linkType: hard
-
-"@nivo/funnel@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/funnel@npm:0.99.0"
-  dependencies:
-    "@nivo/annotations": "npm:0.99.0"
-    "@nivo/colors": "npm:0.99.0"
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/text": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@nivo/tooltip": "npm:0.99.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@types/d3-scale": "npm:^4.0.8"
-    "@types/d3-shape": "npm:^3.1.6"
-    d3-scale: "npm:^4.0.2"
-    d3-shape: "npm:^3.2.0"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/0c765dde2b81e67bfd815b05ff8d3fbca35be272b6e4515d705af37e14796245e0b13c83a622f4d9a70a6b910ed87c5589246d9a050188625d31987d4f6f37a4
-  languageName: node
-  linkType: hard
-
-"@nivo/heatmap@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/heatmap@npm:0.99.0"
-  dependencies:
-    "@nivo/annotations": "npm:0.99.0"
-    "@nivo/axes": "npm:0.99.0"
-    "@nivo/colors": "npm:0.99.0"
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/legends": "npm:0.99.0"
-    "@nivo/scales": "npm:0.99.0"
-    "@nivo/text": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@nivo/tooltip": "npm:0.99.0"
-    "@react-spring/core": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@types/d3-scale": "npm:^4.0.8"
-    d3-scale: "npm:^4.0.2"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/c759e002e4fc05651312fd1bd16d3a92ac9c5ae04d085c3d3021225426c6d9e3fe935c83b2babbbe67d1bde17dab7cd58ff1e17ccddada1b3ceb7d7969b8571e
-  languageName: node
-  linkType: hard
-
-"@nivo/legends@npm:0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/legends@npm:0.99.0"
-  dependencies:
-    "@nivo/colors": "npm:0.99.0"
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/text": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@types/d3-scale": "npm:^4.0.8"
-    d3-scale: "npm:^4.0.2"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/7baca3ce92aeb8d159ab92e0eb841417c6e84ccde4e664546c7f39cd7576664342d5ed6b71e04dbdddb240db5567490e804dcfe9f66a3d003ac9dbe28b21ca12
-  languageName: node
-  linkType: hard
-
-"@nivo/line@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/line@npm:0.99.0"
-  dependencies:
-    "@nivo/annotations": "npm:0.99.0"
-    "@nivo/axes": "npm:0.99.0"
-    "@nivo/colors": "npm:0.99.0"
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/legends": "npm:0.99.0"
-    "@nivo/scales": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@nivo/tooltip": "npm:0.99.0"
-    "@nivo/voronoi": "npm:0.99.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@types/d3-shape": "npm:^3.1.6"
-    d3-shape: "npm:^3.2.0"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/72c467aa48168d0ecc7a63e732783eba7a8de149d76ea416d116789485044abef5ba727edea50c9e2518d407d7d752d6d8c4a59e2b7e12736c9f2fe08fc55f4e
-  languageName: node
-  linkType: hard
-
-"@nivo/pie@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/pie@npm:0.99.0"
-  dependencies:
-    "@nivo/arcs": "npm:0.99.0"
-    "@nivo/colors": "npm:0.99.0"
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/legends": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@nivo/tooltip": "npm:0.99.0"
-    "@types/d3-shape": "npm:^3.1.6"
-    d3-shape: "npm:^3.2.0"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/402a791f101337c5c1254ad68c46efeee41956372e75dcf93f2cf9b4e79c03f75a464c817782c65741000ddcf2c7ca6423dcce646072991a97b4e46d344520ec
-  languageName: node
-  linkType: hard
-
-"@nivo/scales@npm:0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/scales@npm:0.99.0"
-  dependencies:
-    "@types/d3-interpolate": "npm:^3.0.4"
-    "@types/d3-scale": "npm:^4.0.8"
-    "@types/d3-time": "npm:^1.1.1"
-    "@types/d3-time-format": "npm:^3.0.0"
-    d3-interpolate: "npm:^3.0.1"
-    d3-scale: "npm:^4.0.2"
-    d3-time: "npm:^1.0.11"
-    d3-time-format: "npm:^3.0.0"
-    lodash: "npm:^4.17.21"
-  checksum: 10c0/64baf2f198b8b31cdfaab61df84f5e4a0721b3f88c167bfe6bb7af6548a7f1f2ecdd39d11dbf114f2ab8aa034133d2fee5ec04a80f44de39ed1047b7ec9a2c08
-  languageName: node
-  linkType: hard
-
-"@nivo/text@npm:0.99.0, @nivo/text@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/text@npm:0.99.0"
-  dependencies:
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/add071c276ad4809a771e4d42b2dbd9912e22a213828b1407c4caaa09ac623f0978854be11b6844a9c494fda130075325214b9ad75a0c0727241b335477dad88
-  languageName: node
-  linkType: hard
-
-"@nivo/theming@npm:0.99.0, @nivo/theming@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/theming@npm:0.99.0"
-  dependencies:
-    lodash: "npm:^4.17.21"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/bc69e59a632e3106e061c44b0f7c86d8f757002b147e7e9ec93a0b11286ade71d67cf90d720484867c7dc933f0b33ec4135814adc7100f70700799f6ff05f59b
-  languageName: node
-  linkType: hard
-
-"@nivo/tooltip@npm:0.99.0, @nivo/tooltip@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/tooltip@npm:0.99.0"
-  dependencies:
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/0446ce0c31f2de20854a1e793bb222ee5f26d723df7c5008de0f853f5e0deafee7865bcca9b3a0584a6cb8e2b015d7875b487a880d5ae9dab8d2489bb8e9ba5b
-  languageName: node
-  linkType: hard
-
-"@nivo/treemap@npm:^0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/treemap@npm:0.99.0"
-  dependencies:
-    "@nivo/colors": "npm:0.99.0"
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/text": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@nivo/tooltip": "npm:0.99.0"
-    "@react-spring/core": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@react-spring/web": "npm:9.4.5 || ^9.7.2 || ^10.0"
-    "@types/d3-hierarchy": "npm:^3.1.7"
-    d3-hierarchy: "npm:^3.1.2"
-    lodash: "npm:^4.17.21"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/458b3d4c9ecdbcb3cbeaeb3bdf38c804b7cb95656d455f49e85131030a42aca8b163a91c3805260ded7e7928450b8cc03b39c2bf5351d646733b65199ffca7db
-  languageName: node
-  linkType: hard
-
-"@nivo/voronoi@npm:0.99.0":
-  version: 0.99.0
-  resolution: "@nivo/voronoi@npm:0.99.0"
-  dependencies:
-    "@nivo/core": "npm:0.99.0"
-    "@nivo/theming": "npm:0.99.0"
-    "@nivo/tooltip": "npm:0.99.0"
-    "@types/d3-delaunay": "npm:^6.0.4"
-    "@types/d3-scale": "npm:^4.0.8"
-    d3-delaunay: "npm:^6.0.4"
-    d3-scale: "npm:^4.0.2"
-  peerDependencies:
-    react: ^16.14 || ^17.0 || ^18.0 || ^19.0
-  checksum: 10c0/948610972553ec31785804a03304c14e81a5aabae077560803721068582d6fcde8d6d4bc71c77f0ca6c1c6350f48bb638dda15ffd3aa8878b598017c0be117f0
-  languageName: node
-  linkType: hard
-
-"@nodable/entities@npm:^3.0.1":
+"@nodable/entities@npm:^3.1.0":
   version: 3.1.0
   resolution: "@nodable/entities@npm:3.1.0"
   checksum: 10c0/a1a2a081949a72da17846dc44962dc95a2bf5268867407fc4f6b686acda4dc5e9fd85f0398999969309b9f7fe0fbe85947a91c1ddac47eba8f9b58224c36f6fb
@@ -997,15 +559,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@preact/compat@npm:^18.3.1, react-dom@npm:@preact/compat@*, react@npm:@preact/compat@*":
-  version: 18.3.2
-  resolution: "@preact/compat@npm:18.3.2"
-  peerDependencies:
-    preact: "*"
-  checksum: 10c0/2e8a5d849b921cb6ff86207110411530ee3c9ad978f923702085de3539a562e3cb52fe03844908c1c2c8fc27cdf6b36778de213d2596de4089ee01e0845a9555
-  languageName: node
-  linkType: hard
-
 "@preact/signals-core@npm:^1.12.2, @preact/signals-core@npm:^1.14.4":
   version: 1.14.4
   resolution: "@preact/signals-core@npm:1.14.4"
@@ -1021,73 +574,6 @@ __metadata:
   peerDependencies:
     preact: ">= 10.25.0 || >=11.0.0-0"
   checksum: 10c0/9e2c01153243e4aa4cf56005329c33942618d6ccd47bff92d82630f84c0d10663067ca9fd2ed2728a16317350e8d1ed853cd7d7ff4c0519189199964d108bdfb
-  languageName: node
-  linkType: hard
-
-"@react-spring/animated@npm:~10.1.2":
-  version: 10.1.2
-  resolution: "@react-spring/animated@npm:10.1.2"
-  dependencies:
-    "@react-spring/shared": "npm:~10.1.2"
-    "@react-spring/types": "npm:~10.1.2"
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/c5af2d6e292ef7b0873dad0c0640f21f8bc4c45c37ec8e85787cded5e26742456e3023cba717fa977c555e5583e10af41aef8501dc9f03a6fbd79a520c934b44
-  languageName: node
-  linkType: hard
-
-"@react-spring/core@npm:9.4.5 || ^9.7.2 || ^10.0, @react-spring/core@npm:~10.1.2":
-  version: 10.1.2
-  resolution: "@react-spring/core@npm:10.1.2"
-  dependencies:
-    "@react-spring/animated": "npm:~10.1.2"
-    "@react-spring/shared": "npm:~10.1.2"
-    "@react-spring/types": "npm:~10.1.2"
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/244e1a417d74cf201299798bb87d8280922fc6c2ee43ecf50ac063680484d59cf7fe4dd0874bef7425abec47b472932a6b045591619774bda8418b7e420e7dc3
-  languageName: node
-  linkType: hard
-
-"@react-spring/rafz@npm:~10.1.2":
-  version: 10.1.2
-  resolution: "@react-spring/rafz@npm:10.1.2"
-  checksum: 10c0/d019061af956a0320fab8a664f1470de5744f968a68b2d53cc609fcbfe4edf97e0d1bfc1d6ef1526e5d689745f2fe6bf7893fa242a3dd4f3b6bb3e34d67b3bb6
-  languageName: node
-  linkType: hard
-
-"@react-spring/shared@npm:~10.1.2":
-  version: 10.1.2
-  resolution: "@react-spring/shared@npm:10.1.2"
-  dependencies:
-    "@react-spring/rafz": "npm:~10.1.2"
-    "@react-spring/types": "npm:~10.1.2"
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/444432f25362de8d05954e99e2f550acee49b0ab3b6d8ddf193809c6d2815f1b0d6cdce123c299e535078de534dee2fd3e3278c4aea5185df9aa74195831f297
-  languageName: node
-  linkType: hard
-
-"@react-spring/types@npm:~10.1.2":
-  version: 10.1.2
-  resolution: "@react-spring/types@npm:10.1.2"
-  checksum: 10c0/073f4ecd5e0cc18524ef36c8d28ef0fbd2582f8cbeb3e433680314d0df96a7a1279cbe7c13f2167132fe42f4e7bb68f50d24744b2b0d1e6c55c5eba8b6e643c2
-  languageName: node
-  linkType: hard
-
-"@react-spring/web@npm:9.4.5 || ^9.7.2 || ^10.0, @react-spring/web@npm:^10.0.3":
-  version: 10.1.2
-  resolution: "@react-spring/web@npm:10.1.2"
-  dependencies:
-    "@react-spring/animated": "npm:~10.1.2"
-    "@react-spring/core": "npm:~10.1.2"
-    "@react-spring/shared": "npm:~10.1.2"
-    "@react-spring/types": "npm:~10.1.2"
-    csstype: "npm:^3.2.3"
-  peerDependencies:
-    react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react-dom: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/e6f518ba53ec87fe542876e6c7662170672f4890f72d186f0aef42ade503cafd2e69fe6a50aacb8a9747b9b310b49a72da86c74cd269c2ee3955c2d4f825df8e
   languageName: node
   linkType: hard
 
@@ -1220,63 +706,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/d3-color@npm:*, @types/d3-color@npm:^3.0.0":
-  version: 3.1.3
-  resolution: "@types/d3-color@npm:3.1.3"
-  checksum: 10c0/65eb0487de606eb5ad81735a9a5b3142d30bc5ea801ed9b14b77cb14c9b909f718c059f13af341264ee189acf171508053342142bdf99338667cea26a2d8d6ae
-  languageName: node
-  linkType: hard
-
-"@types/d3-delaunay@npm:^6.0.4":
-  version: 6.0.4
-  resolution: "@types/d3-delaunay@npm:6.0.4"
-  checksum: 10c0/d154a8864f08c4ea23ecb9bdabcef1c406a25baa8895f0cb08a0ed2799de0d360e597552532ce7086ff0cdffa8f3563f9109d18f0191459d32bb620a36939123
-  languageName: node
-  linkType: hard
-
-"@types/d3-format@npm:^1.4.1":
-  version: 1.4.5
-  resolution: "@types/d3-format@npm:1.4.5"
-  checksum: 10c0/d4dbfff22afdf1ad60db7115e877b891864fac380537534dbacf9b5f87cdcd0a418e8d83d4947c59ed8715befa7d018aecd8445f05ae3a5b0796dd495508c082
-  languageName: node
-  linkType: hard
-
-"@types/d3-hierarchy@npm:^3.1.7":
-  version: 3.1.7
-  resolution: "@types/d3-hierarchy@npm:3.1.7"
-  checksum: 10c0/873711737d6b8e7b6f1dda0bcd21294a48f75024909ae510c5d2c21fad2e72032e0958def4d9f68319d3aaac298ad09c49807f8bfc87a145a82693b5208613c7
-  languageName: node
-  linkType: hard
-
-"@types/d3-interpolate@npm:^3.0.4":
-  version: 3.0.4
-  resolution: "@types/d3-interpolate@npm:3.0.4"
-  dependencies:
-    "@types/d3-color": "npm:*"
-  checksum: 10c0/066ebb8da570b518dd332df6b12ae3b1eaa0a7f4f0c702e3c57f812cf529cc3500ec2aac8dc094f31897790346c6b1ebd8cd7a077176727f4860c2b181a65ca4
-  languageName: node
-  linkType: hard
-
 "@types/d3-path@npm:*":
   version: 3.1.1
   resolution: "@types/d3-path@npm:3.1.1"
   checksum: 10c0/2c36eb31ebaf2ce4712e793fd88087117976f7c4ed69cc2431825f999c8c77cca5cea286f3326432b770739ac6ccd5d04d851eb65e7a4dbcc10c982b49ad2c02
-  languageName: node
-  linkType: hard
-
-"@types/d3-scale-chromatic@npm:^3.0.0":
-  version: 3.1.0
-  resolution: "@types/d3-scale-chromatic@npm:3.1.0"
-  checksum: 10c0/93c564e02d2e97a048e18fe8054e4a935335da6ab75a56c3df197beaa87e69122eef0dfbeb7794d4a444a00e52e3123514ee27cec084bd21f6425b7037828cc2
-  languageName: node
-  linkType: hard
-
-"@types/d3-scale@npm:^4.0.8":
-  version: 4.0.9
-  resolution: "@types/d3-scale@npm:4.0.9"
-  dependencies:
-    "@types/d3-time": "npm:*"
-  checksum: 10c0/4ac44233c05cd50b65b33ecb35d99fdf07566bcdbc55bc1306b2f27d1c5134d8c560d356f2c8e76b096e9125ffb8d26d95f78d56e210d1c542cb255bdf31d6c8
   languageName: node
   linkType: hard
 
@@ -1286,43 +719,6 @@ __metadata:
   dependencies:
     "@types/d3-path": "npm:*"
   checksum: 10c0/38e59771c1c4c83b67aa1f941ce350410522a149d2175832fdc06396b2bb3b2c1a2dd549e0f8230f9f24296ee5641a515eaf10f55ee1ef6c4f83749e2dd7dcfd
-  languageName: node
-  linkType: hard
-
-"@types/d3-shape@npm:^3.1.6":
-  version: 3.2.0
-  resolution: "@types/d3-shape@npm:3.2.0"
-  dependencies:
-    "@types/d3-path": "npm:*"
-  checksum: 10c0/bffd3795875532747706ffd9978d7078672ca2cfc30f2fd047c5ecab6dac739656f6ca0e7b934c6229a635dd83e7c564e6b3becd347304e620211acca2c1a5a9
-  languageName: node
-  linkType: hard
-
-"@types/d3-time-format@npm:^2.3.1":
-  version: 2.3.4
-  resolution: "@types/d3-time-format@npm:2.3.4"
-  checksum: 10c0/37b447f7338ab99d1591c7c2e55dde3b35916904132040046de4ad68a5691580bc29f23d04d6ce262454bc2713f1fbeaac912b5b44efcd8b733adc30b08ce28a
-  languageName: node
-  linkType: hard
-
-"@types/d3-time-format@npm:^3.0.0":
-  version: 3.0.4
-  resolution: "@types/d3-time-format@npm:3.0.4"
-  checksum: 10c0/3c0d22ff0e30610036d6f75f791fe8d957e750511e930bb4ea466bb43e1505497ffac8a77a0e62b3f0f5ee3c5515202fecfc7d3522ff78d2487af19d398d2184
-  languageName: node
-  linkType: hard
-
-"@types/d3-time@npm:*":
-  version: 3.0.4
-  resolution: "@types/d3-time@npm:3.0.4"
-  checksum: 10c0/6d9e2255d63f7a313a543113920c612e957d70da4fb0890931da6c2459010291b8b1f95e149a538500c1c99e7e6c89ffcce5554dd29a31ff134a38ea94b6d174
-  languageName: node
-  linkType: hard
-
-"@types/d3-time@npm:^1.1.1":
-  version: 1.1.4
-  resolution: "@types/d3-time@npm:1.1.4"
-  checksum: 10c0/d1dafa4605c10739de216bdf3dfe9c3953e583e849dc5586216525897c96bbbae8972c50e9c11a4c54e700c089914cf7a9764e9806d316a84838ecf9e5c52722
   languageName: node
   linkType: hard
 
@@ -1484,7 +880,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"adm-zip@npm:^0.6.0":
+"adm-zip@npm:0.6.1":
   version: 0.6.1
   resolution: "adm-zip@npm:0.6.1"
   checksum: 10c0/78233c6fbfd418dd605ef3c4c6a656406a49f81f716f2850d565f5e55915f18b99f4fdaf15436d77c73536da0915eeca33adab8055872a983b0ac7d07664cd25
@@ -1559,7 +955,7 @@ __metadata:
     "@types/d3-shape": "npm:^3"
     "@types/node": "npm:^26.6.6"
     "@vitest/runner": "npm:^4.1.2"
-    allure: "npm:3.16.0"
+    allure: "npm:3.33.0"
     allure-js-commons: "npm:^3.11.0"
     allure-playwright: "npm:^3.11.0"
     allure-vitest: "npm:^3.14.0"
@@ -1576,40 +972,43 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"allure@npm:3.16.0":
-  version: 3.16.0
-  resolution: "allure@npm:3.16.0"
+"allure@npm:3.33.0":
+  version: 3.33.0
+  resolution: "allure@npm:3.33.0"
   dependencies:
-    "@allurereport/charts-api": "npm:3.16.0"
-    "@allurereport/ci": "npm:3.16.0"
-    "@allurereport/core": "npm:3.16.0"
-    "@allurereport/core-api": "npm:3.16.0"
-    "@allurereport/directory-watcher": "npm:3.16.0"
-    "@allurereport/plugin-agent": "npm:3.16.0"
-    "@allurereport/plugin-allure2": "npm:3.16.0"
-    "@allurereport/plugin-api": "npm:3.16.0"
-    "@allurereport/plugin-awesome": "npm:3.16.0"
-    "@allurereport/plugin-classic": "npm:3.16.0"
-    "@allurereport/plugin-csv": "npm:3.16.0"
-    "@allurereport/plugin-dashboard": "npm:3.16.0"
-    "@allurereport/plugin-jira": "npm:3.16.0"
-    "@allurereport/plugin-log": "npm:3.16.0"
-    "@allurereport/plugin-progress": "npm:3.16.0"
-    "@allurereport/plugin-server-reload": "npm:3.16.0"
-    "@allurereport/plugin-slack": "npm:3.16.0"
-    "@allurereport/reader-api": "npm:3.16.0"
-    "@allurereport/service": "npm:3.16.0"
-    "@allurereport/static-server": "npm:3.16.0"
-    adm-zip: "npm:^0.6.0"
+    "@allurereport/charts-api": "npm:3.33.0"
+    "@allurereport/ci": "npm:3.33.0"
+    "@allurereport/cli-commons": "npm:3.33.0"
+    "@allurereport/core": "npm:3.33.0"
+    "@allurereport/core-api": "npm:3.33.0"
+    "@allurereport/directory-watcher": "npm:3.33.0"
+    "@allurereport/plugin-agent": "npm:3.33.0"
+    "@allurereport/plugin-allure2": "npm:3.33.0"
+    "@allurereport/plugin-api": "npm:3.33.0"
+    "@allurereport/plugin-awesome": "npm:3.33.0"
+    "@allurereport/plugin-classic": "npm:3.33.0"
+    "@allurereport/plugin-csv": "npm:3.33.0"
+    "@allurereport/plugin-dashboard": "npm:3.33.0"
+    "@allurereport/plugin-jira": "npm:3.33.0"
+    "@allurereport/plugin-log": "npm:3.33.0"
+    "@allurereport/plugin-metrics": "npm:3.33.0"
+    "@allurereport/plugin-progress": "npm:3.33.0"
+    "@allurereport/plugin-server-reload": "npm:3.33.0"
+    "@allurereport/plugin-slack": "npm:3.33.0"
+    "@allurereport/plugin-xray": "npm:3.33.0"
+    "@allurereport/reader-api": "npm:3.33.0"
+    "@allurereport/service": "npm:3.33.0"
+    "@allurereport/static-server": "npm:3.33.0"
+    adm-zip: "npm:0.6.1"
     clipanion: "npm:^4.0.0-rc.4"
     glob: "npm:^13.0.6"
     lodash.omit: "npm:^4.18.0"
     prompts: "npm:^2.4.2"
     typanion: "npm:^3.14.0"
-    yoctocolors: "npm:^2.1.2"
+    yoctocolors: "npm:^2.2.0"
   bin:
     allure: ./cli.js
-  checksum: 10c0/d758d86cb1ca70f58f6f205f8aae555e58a76aeae25d8085a2efc95487ad09660122e8cab68c0c298c8375ca82fdfd571ab34515f473f7980e98ac17d837b5d2
+  checksum: 10c0/aaa208c674e2fe9d9b794336aed7f485134504a758db22f0b21630706f604a8a87bb42ac26478f1f7def825bd96deac2b6497d47eab7cf4dc33649275bab3dd1
   languageName: node
   linkType: hard
 
@@ -1638,10 +1037,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"argparse@npm:^2.0.1":
-  version: 2.0.1
-  resolution: "argparse@npm:2.0.1"
-  checksum: 10c0/c5640c2d89045371c7cedd6a70212a04e360fd34d6edeae32f6952c63949e3525ea77dbec0289d8213a99bbaeab5abfa860b5c12cf88a2e6cf8106e90dd27a7e
+"argparse@npm:^3.0.3":
+  version: 3.0.4
+  resolution: "argparse@npm:3.0.4"
+  checksum: 10c0/845346e39e677b46f8558cece7c8dad1f7045f8b86af33356d8565b26a16940bf770a14a51d6da40ce76554a141e0e95b514d055d1da17a2f1b42df7d523fa0f
   languageName: node
   linkType: hard
 
@@ -1673,15 +1072,26 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axios@npm:^1.18.1":
-  version: 1.20.0
-  resolution: "axios@npm:1.20.0"
+"axios@npm:^1.20.0":
+  version: 1.22.0
+  resolution: "axios@npm:1.22.0"
   dependencies:
-    follow-redirects: "npm:^1.16.0"
+    follow-redirects: "npm:^1.16.2"
     form-data: "npm:^4.0.6"
     https-proxy-agent: "npm:^5.0.1"
-    proxy-from-env: "npm:^2.1.0"
-  checksum: 10c0/976088acf532286356f4c2e65df1ef47ba7da3936d83e928d0d64357bbf5370456abd3eb5826c15df322335fcb1fe200d4a84b4fcf20ffccdd63b40d80fa495c
+  checksum: 10c0/6005369fc75b99c53502c773c4576a33a4419800841060cb0e7b3e29c076cad0f1863eeab0924e507723194d539b6e1ed5879e1d2c75af7877627eea15a334db
+  languageName: node
+  linkType: hard
+
+"b4a@npm:^1.6.4":
+  version: 1.9.1
+  resolution: "b4a@npm:1.9.1"
+  peerDependencies:
+    react-native-b4a: "*"
+  peerDependenciesMeta:
+    react-native-b4a:
+      optional: true
+  checksum: 10c0/6b3f11a2d1621d932d9accbaadac39b98fbec85bdef9b9bb6aa5d2b44bc87b27d5f3e0479f28ff3dd5536af1aa098f852ffc8966a949710aaabccce78e55384a
   languageName: node
   linkType: hard
 
@@ -1692,6 +1102,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"bare-events@npm:^2.7.0":
+  version: 2.10.3
+  resolution: "bare-events@npm:2.10.3"
+  peerDependencies:
+    bare-abort-controller: "*"
+  peerDependenciesMeta:
+    bare-abort-controller:
+      optional: true
+  checksum: 10c0/a011c123c056b842de2f1dc27326f82cd9856435c5c3d79fb7d7bf906ee57bd9565ce209f19951d89228967ea43ec32ca0b9a9103fbfb45aab228c589acb886f
+  languageName: node
+  linkType: hard
+
 "base64-js@npm:^1.3.1":
   version: 1.5.1
   resolution: "base64-js@npm:1.5.1"
@@ -1699,12 +1121,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"brace-expansion@npm:^5.0.8":
-  version: 5.0.12
-  resolution: "brace-expansion@npm:5.0.12"
+"brace-expansion@npm:^5.0.12":
+  version: 5.1.2
+  resolution: "brace-expansion@npm:5.1.2"
   dependencies:
     balanced-match: "npm:^4.0.2"
-  checksum: 10c0/a40ac64d3bdb5bb222456514d3633c1f627f03b844f509c69e70f98b78be0ce85e21b44bbfecdd0ddd4cc0855ca4242b41ea96ddccf88c7c3c7a84405474bb3a
+  checksum: 10c0/1384303638781c6a5eb3c8a7201a05e9539505792a48ec89c946b88870b7eb758c4ce26e7b5c6ae258df8b3fad5832e2ff541630931b980c3a0d9bb742962be4
   languageName: node
   linkType: hard
 
@@ -1760,13 +1182,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chownr@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "chownr@npm:3.0.0"
-  checksum: 10c0/43925b87700f7e3893296c8e9c56cc58f926411cce3a6e5898136daaf08f08b9a8eb76d37d3267e707d0dcc17aed2e2ebdf5848c0c3ce95cf910a919935c1b10
-  languageName: node
-  linkType: hard
-
 "clipanion@npm:^4.0.0-rc.4":
   version: 4.0.0-rc.4
   resolution: "clipanion@npm:4.0.0-rc.4"
@@ -1775,13 +1190,6 @@ __metadata:
   peerDependencies:
     typanion: "*"
   checksum: 10c0/047b415b59a5e9777d00690fba563ccc850eca6bf27790a88d1deea3ecc8a89840ae9aed554ff284cc698a9f3f20256e43c25ff4a7c4c90a71e5e7d9dca61dd1
-  languageName: node
-  linkType: hard
-
-"clsx@npm:^2.1.1":
-  version: 2.1.1
-  resolution: "clsx@npm:2.1.1"
-  checksum: 10c0/c4c8eb865f8c82baab07e71bfa8897c73454881c4f99d6bc81585aecd7c441746c1399d08363dc096c550cceaf97bd4ce1e8854e1771e9998d9f94c4fe075839
   languageName: node
   linkType: hard
 
@@ -1834,13 +1242,13 @@ __metadata:
   linkType: hard
 
 "cross-spawn@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "cross-spawn@npm:7.0.6"
+  version: 7.1.2
+  resolution: "cross-spawn@npm:7.1.2"
   dependencies:
     path-key: "npm:^3.1.0"
     shebang-command: "npm:^2.0.0"
     which: "npm:^2.0.1"
-  checksum: 10c0/053ea8b2135caff68a9e81470e845613e374e7309a47731e81639de3eaeb90c3d01af0e0b44d2ab9d50b43467223b88567dfeb3262db942dc063b9976718ffc1
+  checksum: 10c0/cecdc14aceff68436dd7472d0a64dc26c7e60bdd976089380c0ec2fccb8fe6ac31a9c4832f573f28b4b6e4c8c091baae8ea93ce4254ad26934b590cad26680d1
   languageName: node
   linkType: hard
 
@@ -1851,23 +1259,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"csstype@npm:^3.2.3":
-  version: 3.2.3
-  resolution: "csstype@npm:3.2.3"
-  checksum: 10c0/cd29c51e70fa822f1cecd8641a1445bed7063697469d35633b516e60fe8c1bde04b08f6c5b6022136bb669b64c63d4173af54864510fbb4ee23281801841a3ce
-  languageName: node
-  linkType: hard
-
-"d3-array@npm:2":
-  version: 2.12.1
-  resolution: "d3-array@npm:2.12.1"
-  dependencies:
-    internmap: "npm:^1.0.0"
-  checksum: 10c0/7eca10427a9f113a4ca6a0f7301127cab26043fd5e362631ef5a0edd1c4b2dd70c56ed317566700c31e4a6d88b55f3951aaba192291817f243b730cb2352882e
-  languageName: node
-  linkType: hard
-
-"d3-array@npm:2 - 3, d3-array@npm:2.10.0 - 3, d3-array@npm:^3.2.4":
+"d3-array@npm:2 - 3, d3-array@npm:2.10.0 - 3":
   version: 3.2.4
   resolution: "d3-array@npm:3.2.4"
   dependencies:
@@ -1876,95 +1268,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"d3-axis@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "d3-axis@npm:3.0.0"
-  checksum: 10c0/a271e70ba1966daa5aaf6a7f959ceca3e12997b43297e757c7b945db2e1ead3c6ee226f2abcfa22abbd4e2e28bd2b71a0911794c4e5b911bbba271328a582c78
-  languageName: node
-  linkType: hard
-
-"d3-brush@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "d3-brush@npm:3.0.0"
-  dependencies:
-    d3-dispatch: "npm:1 - 3"
-    d3-drag: "npm:2 - 3"
-    d3-interpolate: "npm:1 - 3"
-    d3-selection: "npm:3"
-    d3-transition: "npm:3"
-  checksum: 10c0/07baf00334c576da2f68a91fc0da5732c3a5fa19bd3d7aed7fd24d1d674a773f71a93e9687c154176f7246946194d77c48c2d8fed757f5dcb1a4740067ec50a8
-  languageName: node
-  linkType: hard
-
-"d3-collection@npm:^1.0.4":
-  version: 1.0.7
-  resolution: "d3-collection@npm:1.0.7"
-  checksum: 10c0/7a3c7f733ce4a1a02f46a96c7dd02f8e46a2fa83fc4195682fd33624d6a56fbda6388c86ff5d30799cc768cb63bffcdb216b45c51a8d6e0b23117db9c18bedb3
-  languageName: node
-  linkType: hard
-
-"d3-color@npm:1 - 3, d3-color@npm:^3.1.0":
+"d3-color@npm:1 - 3":
   version: 3.1.0
   resolution: "d3-color@npm:3.1.0"
   checksum: 10c0/a4e20e1115fa696fce041fbe13fbc80dc4c19150fa72027a7c128ade980bc0eeeba4bcf28c9e21f0bce0e0dbfe7ca5869ef67746541dcfda053e4802ad19783c
   languageName: node
   linkType: hard
 
-"d3-delaunay@npm:^6.0.4":
-  version: 6.0.4
-  resolution: "d3-delaunay@npm:6.0.4"
-  dependencies:
-    delaunator: "npm:5"
-  checksum: 10c0/57c3aecd2525664b07c4c292aa11cf49b2752c0cf3f5257f752999399fe3c592de2d418644d79df1f255471eec8057a9cc0c3062ed7128cb3348c45f69597754
-  languageName: node
-  linkType: hard
-
-"d3-dispatch@npm:1 - 3":
-  version: 3.0.1
-  resolution: "d3-dispatch@npm:3.0.1"
-  checksum: 10c0/6eca77008ce2dc33380e45d4410c67d150941df7ab45b91d116dbe6d0a3092c0f6ac184dd4602c796dc9e790222bad3ff7142025f5fd22694efe088d1d941753
-  languageName: node
-  linkType: hard
-
-"d3-drag@npm:2 - 3":
-  version: 3.0.0
-  resolution: "d3-drag@npm:3.0.0"
-  dependencies:
-    d3-dispatch: "npm:1 - 3"
-    d3-selection: "npm:3"
-  checksum: 10c0/d2556e8dc720741a443b595a30af403dd60642dfd938d44d6e9bfc4c71a962142f9a028c56b61f8b4790b65a34acad177d1263d66f103c3c527767b0926ef5aa
-  languageName: node
-  linkType: hard
-
-"d3-ease@npm:1 - 3":
-  version: 3.0.1
-  resolution: "d3-ease@npm:3.0.1"
-  checksum: 10c0/fec8ef826c0cc35cda3092c6841e07672868b1839fcaf556e19266a3a37e6bc7977d8298c0fcb9885e7799bfdcef7db1baaba9cd4dcf4bc5e952cf78574a88b0
-  languageName: node
-  linkType: hard
-
-"d3-format@npm:1 - 3, d3-format@npm:^3.1.0":
+"d3-format@npm:1 - 3":
   version: 3.1.2
   resolution: "d3-format@npm:3.1.2"
   checksum: 10c0/0de452ae07585238e7f01607a7e0066665c34609652188b6ac7dc9f424f69465a425e07d16d79bd0e5955202ac7f241c66d0c76f68a79fc6f4857c94cf420652
   languageName: node
   linkType: hard
 
-"d3-format@npm:^1.4.4":
-  version: 1.4.5
-  resolution: "d3-format@npm:1.4.5"
-  checksum: 10c0/40800a2fb2182d2d711cea3acc2b8b2b3afdb6f644c51de77feb9b08a6150b14c753933d2fd4ad2f6f45130757b738673372c45b4b820466c560f3b1ec0b3ce8
-  languageName: node
-  linkType: hard
-
-"d3-hierarchy@npm:^3.1.2":
-  version: 3.1.2
-  resolution: "d3-hierarchy@npm:3.1.2"
-  checksum: 10c0/6dcdb480539644aa7fc0d72dfc7b03f99dfbcdf02714044e8c708577e0d5981deb9d3e99bbbb2d26422b55bcc342ac89a0fa2ea6c9d7302e2fc0951dd96f89cf
-  languageName: node
-  linkType: hard
-
-"d3-interpolate@npm:1 - 3, d3-interpolate@npm:1.2.0 - 3, d3-interpolate@npm:^3.0.1":
+"d3-interpolate@npm:1.2.0 - 3, d3-interpolate@npm:^3.0.1":
   version: 3.0.1
   resolution: "d3-interpolate@npm:3.0.1"
   dependencies:
@@ -1980,23 +1298,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"d3-regression@npm:^1.3.10":
-  version: 1.3.10
-  resolution: "d3-regression@npm:1.3.10"
-  checksum: 10c0/3255e6a6e3a9dfdf088ea4f3d57ec37c8ac8b75cda5ba8a0d943088a12c885ceb77902f549659ccacbbc89b359a2da7a6c428874f28dbf2843b38adf5447cf80
-  languageName: node
-  linkType: hard
-
-"d3-scale-chromatic@npm:^3.0.0":
-  version: 3.1.0
-  resolution: "d3-scale-chromatic@npm:3.1.0"
-  dependencies:
-    d3-color: "npm:1 - 3"
-    d3-interpolate: "npm:1 - 3"
-  checksum: 10c0/9a3f4671ab0b971f4a411b42180d7cf92bfe8e8584e637ce7e698d705e18d6d38efbd20ec64f60cc0dfe966c20d40fc172565bc28aaa2990c0a006360eed91af
-  languageName: node
-  linkType: hard
-
 "d3-scale@npm:^4.0.2":
   version: 4.0.2
   resolution: "d3-scale@npm:4.0.2"
@@ -2007,20 +1308,6 @@ __metadata:
     d3-time: "npm:2.1.1 - 3"
     d3-time-format: "npm:2 - 4"
   checksum: 10c0/65d9ad8c2641aec30ed5673a7410feb187a224d6ca8d1a520d68a7d6eac9d04caedbff4713d1e8545be33eb7fec5739983a7ab1d22d4e5ad35368c6729d362f1
-  languageName: node
-  linkType: hard
-
-"d3-selection@npm:3, d3-selection@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "d3-selection@npm:3.0.0"
-  checksum: 10c0/e59096bbe8f0cb0daa1001d9bdd6dbc93a688019abc97d1d8b37f85cd3c286a6875b22adea0931b0c88410d025563e1643019161a883c516acf50c190a11b56b
-  languageName: node
-  linkType: hard
-
-"d3-selection@npm:^1.3.0":
-  version: 1.4.2
-  resolution: "d3-selection@npm:1.4.2"
-  checksum: 10c0/e755b6b62d794d0b968cc6264f37109e425de0d9fd306ce94414b07e46a2c6830d21c1fe0821a660d07e82069b6fe3b67da1b3b909e8f6af8f16f020cd25cae0
   languageName: node
   linkType: hard
 
@@ -2042,69 +1329,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"d3-time-format@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "d3-time-format@npm:3.0.0"
-  dependencies:
-    d3-time: "npm:1 - 2"
-  checksum: 10c0/0abe3379f07d1c12ce8930cdddad1223c99cd3e4eac05cf409b5a7953e9ebed56a95a64b0977f63958cfb6101fa4a2a85533a5eae40df84f22c0117dbf5e8982
-  languageName: node
-  linkType: hard
-
-"d3-time@npm:1 - 2":
-  version: 2.1.1
-  resolution: "d3-time@npm:2.1.1"
-  dependencies:
-    d3-array: "npm:2"
-  checksum: 10c0/4a01770a857bc37d2bafb8f00250e0e6a1fcc8051aea93e5eed168d8ee93e92da508a75ab5e42fc5472aa37e2a83aac68afaf3f12d9167c184ce781faadf5682
-  languageName: node
-  linkType: hard
-
 "d3-time@npm:1 - 3, d3-time@npm:2.1.1 - 3":
   version: 3.1.0
   resolution: "d3-time@npm:3.1.0"
   dependencies:
     d3-array: "npm:2 - 3"
   checksum: 10c0/a984f77e1aaeaa182679b46fbf57eceb6ebdb5f67d7578d6f68ef933f8eeb63737c0949991618a8d29472dbf43736c7d7f17c452b2770f8c1271191cba724ca1
-  languageName: node
-  linkType: hard
-
-"d3-time@npm:^1.0.11":
-  version: 1.1.0
-  resolution: "d3-time@npm:1.1.0"
-  checksum: 10c0/69ab137adff5b22d0fa148ea514a207bd9cd7d2c042ccf34a268f2ef73720b404f0be6e7b56c95650c53caf52080b5254e2a27f0a676f41d1dd22ef8872c8335
-  languageName: node
-  linkType: hard
-
-"d3-timer@npm:1 - 3":
-  version: 3.0.1
-  resolution: "d3-timer@npm:3.0.1"
-  checksum: 10c0/d4c63cb4bb5461d7038aac561b097cd1c5673969b27cbdd0e87fa48d9300a538b9e6f39b4a7f0e3592ef4f963d858c8a9f0e92754db73116770856f2fc04561a
-  languageName: node
-  linkType: hard
-
-"d3-tip@npm:^0.9.1":
-  version: 0.9.1
-  resolution: "d3-tip@npm:0.9.1"
-  dependencies:
-    d3-collection: "npm:^1.0.4"
-    d3-selection: "npm:^1.3.0"
-  checksum: 10c0/438d2484efe6656468f1c8f2ada67041682309e62a0b988efc116eb49eaf44c49bb0960f31a4ed910fa6f5a5c9f9ac166a1a0063bfa54cb717c05b1036f76a13
-  languageName: node
-  linkType: hard
-
-"d3-transition@npm:3, d3-transition@npm:^3.0.1":
-  version: 3.0.1
-  resolution: "d3-transition@npm:3.0.1"
-  dependencies:
-    d3-color: "npm:1 - 3"
-    d3-dispatch: "npm:1 - 3"
-    d3-ease: "npm:1 - 3"
-    d3-interpolate: "npm:1 - 3"
-    d3-timer: "npm:1 - 3"
-  peerDependencies:
-    d3-selection: 2 - 3
-  checksum: 10c0/4e74535dda7024aa43e141635b7522bb70cf9d3dfefed975eb643b36b864762eca67f88fafc2ca798174f83ca7c8a65e892624f824b3f65b8145c6a1a88dbbad
   languageName: node
   linkType: hard
 
@@ -2144,15 +1374,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"delaunator@npm:5":
-  version: 5.1.0
-  resolution: "delaunator@npm:5.1.0"
-  dependencies:
-    robust-predicates: "npm:^3.0.2"
-  checksum: 10c0/6489e3598212ab8759575e30f3ac26063471846e25c779048f441f2ccefd25efb9a52275e7e8e3dcc5bf5bc5c35169cf1de27f985d359fd5a24057be88fd1817
-  languageName: node
-  linkType: hard
-
 "delayed-stream@npm:~1.0.0":
   version: 1.0.0
   resolution: "delayed-stream@npm:1.0.0"
@@ -2167,15 +1388,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:^3.4.0":
-  version: 3.4.17
-  resolution: "dompurify@npm:3.4.17"
+"dompurify@npm:^3.4.17":
+  version: 3.5.1
+  resolution: "dompurify@npm:3.5.1"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10c0/6a12251ef5e700fc91b6d96d33e9f8b5fd590c55276f632cf42d182c5808e9f48d5bef435ab26eac235dfcc05ed8fe95e1c8308dcc502bf1050e561f14d0361a
+  checksum: 10c0/5c61504ed2f7ecb45b5f095926dcc0df1fd1115874269707b7c1adf72a12d30a94b6a8a3d5696822b7e0aa8e85e1da1322b0d86d1f7f7050ad486403cd5a1d81
   languageName: node
   linkType: hard
 
@@ -2197,10 +1418,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"entities@npm:^4.5.0":
-  version: 4.5.0
-  resolution: "entities@npm:4.5.0"
-  checksum: 10c0/5b039739f7621f5d1ad996715e53d964035f75ad3b9a4d38c6b3804bb226e282ffeae2443624d8fdd9c47d8e926ae9ac009c54671243f0c3294c26af7cc85250
+"entities@npm:^8.1.0":
+  version: 8.1.0
+  resolution: "entities@npm:8.1.0"
+  checksum: 10c0/da0bf22912c19d2a4707783e1b905d3f6a977e93e0655a8d2c526455eb3996f668f9f2e4c2a07af8d6927d232c41b6e929a7044df0236c7bf6e9c38e070e3719
   languageName: node
   linkType: hard
 
@@ -2269,6 +1490,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"events-universal@npm:^1.0.0":
+  version: 1.0.1
+  resolution: "events-universal@npm:1.0.1"
+  dependencies:
+    bare-events: "npm:^2.7.0"
+  checksum: 10c0/a1d9a5e9f95843650f8ec240dd1221454c110189a9813f32cdf7185759b43f1f964367ac7dca4ebc69150b59043f2d77c7e122b0d03abf7c25477ea5494785a5
+  languageName: node
+  linkType: hard
+
 "events@npm:^3.3.0":
   version: 3.3.0
   resolution: "events@npm:3.3.0"
@@ -2290,29 +1520,36 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-xml-builder@npm:^1.2.0":
-  version: 1.3.1
-  resolution: "fast-xml-builder@npm:1.3.1"
-  dependencies:
-    path-expression-matcher: "npm:^1.6.2"
-    xml-naming: "npm:^0.3.0"
-  checksum: 10c0/5aaf30465e6ba4ae9780eb3916878d5bd40763a3fd6b8b079a76aabe8f3e9e852327280e7c1be2b63ec141424b6ec61b7ab8acca8b3948779b164b004a294b4c
+"fast-fifo@npm:^1.2.0, fast-fifo@npm:^1.3.2":
+  version: 1.3.2
+  resolution: "fast-fifo@npm:1.3.2"
+  checksum: 10c0/d53f6f786875e8b0529f784b59b4b05d4b5c31c651710496440006a398389a579c8dbcd2081311478b5bf77f4b0b21de69109c5a4eabea9d8e8783d1eb864e4c
   languageName: node
   linkType: hard
 
-"fast-xml-parser@npm:^5.7.0":
-  version: 5.11.2
-  resolution: "fast-xml-parser@npm:5.11.2"
+"fast-xml-builder@npm:^1.3.2":
+  version: 1.3.2
+  resolution: "fast-xml-builder@npm:1.3.2"
   dependencies:
-    "@nodable/entities": "npm:^3.0.1"
-    fast-xml-builder: "npm:^1.2.0"
-    is-unsafe: "npm:^2.0.0"
     path-expression-matcher: "npm:^1.6.2"
-    strnum: "npm:^2.4.2"
+    xml-naming: "npm:^0.3.0"
+  checksum: 10c0/804ab2f79937b92a03a583fa54b3dde389064fc98f775746d5ff1aec67691b38374b91dc26b7ebc76157712b9938f8b6e414f6cff44810e566e5f86646200065
+  languageName: node
+  linkType: hard
+
+"fast-xml-parser@npm:^5.11.1":
+  version: 5.12.1
+  resolution: "fast-xml-parser@npm:5.12.1"
+  dependencies:
+    "@nodable/entities": "npm:^3.1.0"
+    fast-xml-builder: "npm:^1.3.2"
+    is-unsafe: "npm:^2.0.3"
+    path-expression-matcher: "npm:^1.6.2"
+    strnum: "npm:^2.5.1"
     xml-naming: "npm:^0.3.0"
   bin:
     fxparser: src/cli/cli.js
-  checksum: 10c0/8e8f947b150c0ecc97fb2a7298faa3e9d3e6720a7773446f17bbadf6f6ef4aff5c3e6ef9b6df81dc9b0abe9480bbcbe13b2ce4b1a27098de31e9190681116312
+  checksum: 10c0/bac77c14de9eb09d28ff2931890fb72cc5c6a0dd73a6b586f677c032669d5006196b30f1505f0d32fbf640e16f5b2fdcc6d6276251f3d53dc3b7d85dd8c651e5
   languageName: node
   linkType: hard
 
@@ -2328,23 +1565,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"find-up@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "find-up@npm:8.0.0"
-  dependencies:
-    locate-path: "npm:^8.0.0"
-    unicorn-magic: "npm:^0.3.0"
-  checksum: 10c0/4c6d2cb92f74bd42ec7344c881a46f6455010d3993f8f55b09bb64298c0a13e11e10200147624db8938590890a15ade69c40f0172698388d0999899f0f2a70a5
-  languageName: node
-  linkType: hard
-
-"follow-redirects@npm:^1.16.0":
-  version: 1.16.2
-  resolution: "follow-redirects@npm:1.16.2"
+"follow-redirects@npm:^1.16.2":
+  version: 1.16.3
+  resolution: "follow-redirects@npm:1.16.3"
   peerDependenciesMeta:
     debug:
       optional: true
-  checksum: 10c0/ff38c8ceb904e505021057f58d395ea5f2e7c34257032960a76b21df1726395ce753f5678b6ee3b15210a557277c00b2607c67b682ee4dec1f33cb5147e08e90
+  checksum: 10c0/0ad440d1d921ce8d7e8cbb3a2f25a15e682086209eb49a84cf2f1d5960d0f238b697d5613893f72e7deb9c915f0bc4c7924f04a0e0c5544b8b7d3b797af5121d
   languageName: node
   linkType: hard
 
@@ -2444,14 +1671,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^13.0.6":
-  version: 13.0.6
-  resolution: "glob@npm:13.0.6"
+"glob@npm:^14.0.6":
+  version: 14.0.7
+  resolution: "glob@npm:14.0.7"
   dependencies:
-    minimatch: "npm:^10.2.2"
+    minimatch: "npm:^11.0.5"
     minipass: "npm:^7.1.3"
-    path-scurry: "npm:^2.0.2"
-  checksum: 10c0/269c236f11a9b50357fe7a8c6aadac667e01deb5242b19c84975628f05f4438d8ee1354bb62c5d6c10f37fd59911b54d7799730633a2786660d8c69f1d18120a
+    path-scurry: "npm:^3.0.0"
+  checksum: 10c0/fc95b248627a46b1f142a82f1b95c23a3b38be60ffe788a8c08aa6b34edb730660b023df50e759d932a99970a70fe6546beb2ebd603e1d4daf2cfe36887474e9
   languageName: node
   linkType: hard
 
@@ -2469,7 +1696,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"handlebars@npm:^4.7.9":
+"handlebars@npm:^4.7.10":
   version: 4.7.10
   resolution: "handlebars@npm:4.7.10"
   dependencies:
@@ -2522,20 +1749,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"i18next@npm:^24.0.2":
-  version: 24.2.3
-  resolution: "i18next@npm:24.2.3"
-  dependencies:
-    "@babel/runtime": "npm:^7.26.10"
-  peerDependencies:
-    typescript: ^5
-  peerDependenciesMeta:
-    typescript:
-      optional: true
-  checksum: 10c0/7ac11a67d618ec714beef303aa497c1249bf5f1977dd3ebe9ca2673dfa6cadbba9e2d39ec1337688903ae3866ce9c1bc22cd6b265e66cce54c5db3a9bbedd390
-  languageName: node
-  linkType: hard
-
 "ieee754@npm:^1.2.1":
   version: 1.2.1
   resolution: "ieee754@npm:1.2.1"
@@ -2547,13 +1760,6 @@ __metadata:
   version: 2.0.3
   resolution: "internmap@npm:2.0.3"
   checksum: 10c0/8cedd57f07bbc22501516fbfc70447f0c6812871d471096fad9ea603516eacc2137b633633daf432c029712df0baefd793686388ddf5737e3ea15074b877f7ed
-  languageName: node
-  linkType: hard
-
-"internmap@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "internmap@npm:1.0.1"
-  checksum: 10c0/60942be815ca19da643b6d4f23bd0bf4e8c97abbd080fb963fe67583b60bdfb3530448ad4486bae40810e92317bded9995cc31411218acc750d72cd4e8646eee
   languageName: node
   linkType: hard
 
@@ -2598,10 +1804,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-unsafe@npm:^2.0.0":
-  version: 2.0.2
-  resolution: "is-unsafe@npm:2.0.2"
-  checksum: 10c0/3f92f6534e326ae13f4a4733d0d6b9f06f2b7ab80d99c1973eb32b33b00cf9bc7a8505e3260f36209c9109f56a46bb64cc6bd0a27e37fee08cd35892a2b6ae44
+"is-unsafe@npm:^2.0.3":
+  version: 2.0.3
+  resolution: "is-unsafe@npm:2.0.3"
+  checksum: 10c0/509ee09ccaa2613c95e3625c39be029fc8838cce29e1582a560d7f11291516cfad55178efbb1062ac50267064a08ce8c724757d0b90c6b45d6ee5e4b121d45a6
   languageName: node
   linkType: hard
 
@@ -2632,15 +1838,6 @@ __metadata:
   version: 4.0.0
   resolution: "isexe@npm:4.0.0"
   checksum: 10c0/5884815115bceac452877659a9c7726382531592f43dc29e5d48b7c4100661aed54018cb90bd36cb2eaeba521092570769167acbb95c18d39afdccbcca06c5ce
-  languageName: node
-  linkType: hard
-
-"jiti@npm:^2.5.1":
-  version: 2.7.0
-  resolution: "jiti@npm:2.7.0"
-  bin:
-    jiti: lib/jiti-cli.mjs
-  checksum: 10c0/1b1e2310a490dce1aeea3da5f5dfe18273516c20ce48be2e98eb8ea452d5f3dcc8fd0cfd6d28b4052a24c5dbab6e3089b2d7e79f0bce7915b10d750929563c42
   languageName: node
   linkType: hard
 
@@ -2899,21 +2096,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"linkify-it@npm:^5.0.2":
-  version: 5.0.2
-  resolution: "linkify-it@npm:5.0.2"
+"linkify-it@npm:^6.1.0":
+  version: 6.1.0
+  resolution: "linkify-it@npm:6.1.0"
   dependencies:
-    uc.micro: "npm:^2.0.0"
-  checksum: 10c0/dd70b1735a13d41a2cff0a058ac3771166038f23f6aff004dd53873cf985c64b107902fe0b544a5b3d1ff6e63249cf9c648fb3ae9f285481db48f56887adb0d6
-  languageName: node
-  linkType: hard
-
-"locate-path@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "locate-path@npm:8.0.0"
-  dependencies:
-    p-locate: "npm:^6.0.0"
-  checksum: 10c0/4c837878b6d1b8557c5d1c624d11d6721d77f4627c14bd84182c85cbb9ec8fc01b5b5f089e21fab17b30fc5ecc14216a3d31f754dfcc5299f1fe9f4c83482fee
+    uc.micro: "npm:^3.0.0"
+  checksum: 10c0/9b2b25244088dc345698fae7d3801c505f001dd0fa052298236bbc49f34e9c744ea73b53801635909a6a411e3b046074b13047aba47b72e26922114a89fea691
   languageName: node
   linkType: hard
 
@@ -2938,13 +2126,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lodash@npm:^4.17.21, lodash@npm:^4.18.1":
-  version: 4.18.1
-  resolution: "lodash@npm:4.18.1"
-  checksum: 10c0/757228fc68805c59789e82185135cf85f05d0b2d3d54631d680ca79ec21944ec8314d4533639a14b8bcfbd97a517e78960933041a5af17ecb693ec6eecb99a27
-  languageName: node
-  linkType: hard
-
 "lru-cache@npm:^11.0.0":
   version: 11.5.3
   resolution: "lru-cache@npm:11.5.3"
@@ -2961,19 +2142,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"markdown-it@npm:^14.2.0":
-  version: 14.3.3
-  resolution: "markdown-it@npm:14.3.3"
+"markdown-it@npm:^15.0.3":
+  version: 15.0.3
+  resolution: "markdown-it@npm:15.0.3"
   dependencies:
-    argparse: "npm:^2.0.1"
-    entities: "npm:^4.5.0"
-    linkify-it: "npm:^5.0.2"
-    mdurl: "npm:^2.0.0"
+    argparse: "npm:^3.0.3"
+    entities: "npm:^8.1.0"
+    linkify-it: "npm:^6.1.0"
+    mdurl: "npm:^2.1.0"
     punycode.js: "npm:^2.3.1"
-    uc.micro: "npm:^2.1.0"
+    uc.micro: "npm:^3.0.0"
   bin:
     markdown-it: bin/markdown-it.mjs
-  checksum: 10c0/d6075ad320731d7fb9f127e496677f4e36cbdba839d7387dabf1f0d07b5c02bdffb46fb3969033817c04e60017e05d4269e4aa74bee58cc0a562a17cc0b6b8ff
+  checksum: 10c0/49e23f7c3b66bceaf4f411854db971eb103db16bdff5643861d5effd2f9b41b64fdeb1d9c43052d3cc7506df4f32ee58d6d5b21631a9abbe53de3c0e30480fd2
   languageName: node
   linkType: hard
 
@@ -2995,7 +2176,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mdurl@npm:^2.0.0":
+"mdurl@npm:^2.1.0":
   version: 2.1.0
   resolution: "mdurl@npm:2.1.0"
   checksum: 10c0/aed11a75b791d596c7104fa6a3d84680e87cd2bfdb32ecfe512e795481d40a64b21d627b325ffd58aadcd15faf7498ac06130b8f198ebec437aceeead24bd1b1
@@ -3016,6 +2197,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"mime-db@npm:^1.54.0":
+  version: 1.54.0
+  resolution: "mime-db@npm:1.54.0"
+  checksum: 10c0/8d907917bc2a90fa2df842cdf5dfeaf509adc15fe0531e07bb2f6ab15992416479015828d6a74200041c492e42cce3ebf78e5ce714388a0a538ea9c53eece284
+  languageName: node
+  linkType: hard
+
 "mime-types@npm:^2.1.35":
   version: 2.1.35
   resolution: "mime-types@npm:2.1.35"
@@ -3025,12 +2213,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^10.2.2":
-  version: 10.2.6
-  resolution: "minimatch@npm:10.2.6"
+"mime-types@npm:^3.0.2":
+  version: 3.0.2
+  resolution: "mime-types@npm:3.0.2"
   dependencies:
-    brace-expansion: "npm:^5.0.8"
-  checksum: 10c0/4559a836243b98bd4d17ea9f7edae698717c76399eea7be374f3737f33164e4907f19e9726891ddeb122f750a5a7fa80d2ac43e851d6e5984dc4ff42ec127d3a
+    mime-db: "npm:^1.54.0"
+  checksum: 10c0/35a0dd1035d14d185664f346efcdb72e93ef7a9b6e9ae808bd1f6358227010267fab52657b37562c80fc888ff76becb2b2938deb5e730818b7983bf8bd359767
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:^11.0.5":
+  version: 11.0.10
+  resolution: "minimatch@npm:11.0.10"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/076259fbe3668047a9ca9ac46aac1eccf3cf2e2ffa6df3ff1fab0f0d628cd197b5d30576639b7e3c7e99a1966a5a5eb6eb5260108f76877c1a73339eabf7c70c
   languageName: node
   linkType: hard
 
@@ -3041,26 +2239,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minipass@npm:^7.0.4, minipass@npm:^7.1.2, minipass@npm:^7.1.3":
+"minipass@npm:^7.1.2, minipass@npm:^7.1.3":
   version: 7.1.3
   resolution: "minipass@npm:7.1.3"
   checksum: 10c0/539da88daca16533211ea5a9ee98dc62ff5742f531f54640dd34429e621955e91cc280a91a776026264b7f9f6735947629f920944e9c1558369e8bf22eb33fbb
-  languageName: node
-  linkType: hard
-
-"minisearch@npm:^7.2.0":
-  version: 7.2.0
-  resolution: "minisearch@npm:7.2.0"
-  checksum: 10c0/64efaf30ead2acb19eb8be49c78352c527812dd2927a0981c9d666339d5d206d132b83038d2bfa756f5161cae5d98f15b07cc7e7b7be6b8278d35d2ecdc2628c
-  languageName: node
-  linkType: hard
-
-"minizlib@npm:^3.1.0":
-  version: 3.1.0
-  resolution: "minizlib@npm:3.1.0"
-  dependencies:
-    minipass: "npm:^7.1.2"
-  checksum: 10c0/5aad75ab0090b8266069c9aabe582c021ae53eb33c6c691054a13a45db3b4f91a7fb1bd79151e6b4e9e9a86727b522527c0a06ec7d45206b745d54cd3097bcec
   languageName: node
   linkType: hard
 
@@ -3080,12 +2262,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nanoid@npm:^5.1.6":
-  version: 5.1.16
-  resolution: "nanoid@npm:5.1.16"
+"nanoid@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "nanoid@npm:6.0.2"
   bin:
     nanoid: bin/nanoid.js
-  checksum: 10c0/04b4f96237f5639716da0e98f453361b313bebaf458bb67dea2d384724fc8b3340a28f032a4373052150bcf3b801d122e291d81ae4fc522969f55c134f4401a3
+  checksum: 10c0/3c0223d2e658e6bab838af37112731df28eb5146b982e1b89bc1889b7a1476e0a36b4aa37ac6a567e7ebaf22a690d7916a80143a84cef77bd77416d0f1d20b9c
   languageName: node
   linkType: hard
 
@@ -3259,30 +2441,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"p-limit@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "p-limit@npm:4.0.0"
-  dependencies:
-    yocto-queue: "npm:^1.0.0"
-  checksum: 10c0/a56af34a77f8df2ff61ddfb29431044557fcbcb7642d5a3233143ebba805fc7306ac1d448de724352861cb99de934bc9ab74f0d16fe6a5460bdbdf938de875ad
-  languageName: node
-  linkType: hard
-
-"p-limit@npm:^7.3.0":
+"p-limit@npm:^7.3.3":
   version: 7.3.3
   resolution: "p-limit@npm:7.3.3"
   dependencies:
     yocto-queue: "npm:^1.2.1"
   checksum: 10c0/47e0125583d81c2f5a32c96dd4a1c63cc3fc106ae8b94d00ec152caabd1f64fe22cfa58ba8b7eef47a89991fa64b3403d1549e1e41470dc787d6074f34015f34
-  languageName: node
-  linkType: hard
-
-"p-locate@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "p-locate@npm:6.0.0"
-  dependencies:
-    p-limit: "npm:^4.0.0"
-  checksum: 10c0/d72fa2f41adce59c198270aa4d3c832536c87a1806e0f69dffb7c1a7ca998fb053915ca833d90f166a8c082d3859eabfed95f01698a3214c20df6bb8de046312
   languageName: node
   linkType: hard
 
@@ -3300,13 +2464,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "path-scurry@npm:2.0.2"
+"path-scurry@npm:^3.0.0":
+  version: 3.0.3
+  resolution: "path-scurry@npm:3.0.3"
   dependencies:
     lru-cache: "npm:^11.0.0"
     minipass: "npm:^7.1.2"
-  checksum: 10c0/b35ad37cf6557a87fd057121ce2be7695380c9138d93e87ae928609da259ea0a170fac6f3ef1eb3ece8a068e8b7f2f3adf5bb2374cf4d4a57fe484954fcc9482
+  checksum: 10c0/e8e932f7cc2406af6111528bead805a986cc01a572af3918f6ab167b467eb544dbd6f7fbdcf47460e6f4e80b4add5fa399ab341c65ca068f030f97ca63bc0ed0
   languageName: node
   linkType: hard
 
@@ -3382,25 +2546,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"preact@npm:^10.28.2":
-  version: 10.29.8
-  resolution: "preact@npm:10.29.8"
-  peerDependencies:
-    preact-render-to-string: ">=5"
-  peerDependenciesMeta:
-    preact-render-to-string:
-      optional: true
-  checksum: 10c0/505460352139e0ce5b9c971b69d8d9f3b73ea0f316e3ff1c0b3db9a1abe206c9dff6ba385eb796253c38fcc08b5ade70cd8da3d9d6c9e9aec1a2fd59348253ae
-  languageName: node
-  linkType: hard
-
-"prismjs@npm:^1.30.0":
-  version: 1.30.0
-  resolution: "prismjs@npm:1.30.0"
-  checksum: 10c0/f56205bfd58ef71ccfcbcb691fd0eb84adc96c6ff21b0b69fc6fdcf02be42d6ef972ba4aed60466310de3d67733f6a746f89f2fb79c00bf217406d465b3e8f23
-  languageName: node
-  linkType: hard
-
 "proc-log@npm:^7.0.0":
   version: 7.0.0
   resolution: "proc-log@npm:7.0.0"
@@ -3425,27 +2570,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"proxy-from-env@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "proxy-from-env@npm:2.1.0"
-  checksum: 10c0/ed01729fd4d094eab619cd7e17ce3698b3413b31eb102c4904f9875e677cd207392795d5b4adee9cec359dfd31c44d5ad7595a3a3ad51c40250e141512281c58
-  languageName: node
-  linkType: hard
-
 "punycode.js@npm:^2.3.1":
   version: 2.3.1
   resolution: "punycode.js@npm:2.3.1"
   checksum: 10c0/1d12c1c0e06127fa5db56bd7fdf698daf9a78104456a6b67326877afc21feaa821257b171539caedd2f0524027fa38e67b13dd094159c8d70b6d26d2bea4dfdb
-  languageName: node
-  linkType: hard
-
-"react-virtualized-auto-sizer@npm:^1.0.26":
-  version: 1.0.26
-  resolution: "react-virtualized-auto-sizer@npm:1.0.26"
-  peerDependencies:
-    react: ^15.3.0 || ^16.0.0-alpha || ^17.0.0 || ^18.0.0 || ^19.0.0
-    react-dom: ^15.3.0 || ^16.0.0-alpha || ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 10c0/788b438c9cb55f94a0561ef07e6bb6e5051ad3d5ececd9b2131014324ffe773b507ac7060f965e44c84bd8d6aa85c686754ac944384878c97f7304c0473a7754
   languageName: node
   linkType: hard
 
@@ -3476,13 +2604,6 @@ __metadata:
   version: 5.1.1
   resolution: "readdirp@npm:5.1.1"
   checksum: 10c0/5e99755684b9104761e48801828f4d2614efa33b1698629929c5985184dc63a7f8233c827832c40dc7be16b00cc871d303cf9de396d2fb74b9465ee2aa2424a1
-  languageName: node
-  linkType: hard
-
-"robust-predicates@npm:^3.0.2":
-  version: 3.0.3
-  resolution: "robust-predicates@npm:3.0.3"
-  checksum: 10c0/ae23a0318be809545f091a076818747848f144495491e24e6df5d767f2bad0a1501bbeac34e78b74681d1437ecff0585f593ebfe6c8d49a50e79c5053b962693
   languageName: node
   linkType: hard
 
@@ -3604,13 +2725,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sortablejs@npm:^1.15.7":
-  version: 1.15.7
-  resolution: "sortablejs@npm:1.15.7"
-  checksum: 10c0/6bfec9876bb66cb401377a52d5b4f832b8841ea55e3d290e4a885e129233558e91253f1e539a3a6374fb0a4575d6fb91567d6f46ebcb3613a808a6562dea4a76
-  languageName: node
-  linkType: hard
-
 "source-map-js@npm:^1.2.2":
   version: 1.2.2
   resolution: "source-map-js@npm:1.2.2"
@@ -3622,13 +2736,6 @@ __metadata:
   version: 0.6.1
   resolution: "source-map@npm:0.6.1"
   checksum: 10c0/ab55398007c5e5532957cb0beee2368529618ac0ab372d789806f5718123cc4367d57de3904b4e6a4170eb5a0b0f41373066d02ca0735a0c4d75c7d328d3e011
-  languageName: node
-  linkType: hard
-
-"split.js@npm:^1.6.5":
-  version: 1.6.5
-  resolution: "split.js@npm:1.6.5"
-  checksum: 10c0/aff3985b838cee93bca712ba178e6be0928760ade1292fd0b38eb5e4da0130341f183a530bde58e85a3cd4d747b68aaacbd381b73552639f5b9773b5d0a7d4e9
   languageName: node
   linkType: hard
 
@@ -3646,6 +2753,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"streamx@npm:^2.15.0":
+  version: 2.28.1
+  resolution: "streamx@npm:2.28.1"
+  dependencies:
+    events-universal: "npm:^1.0.0"
+    fast-fifo: "npm:^1.3.2"
+    text-decoder: "npm:^1.1.0"
+  checksum: 10c0/90871d76712ad9e00f555ffcb0d33bcbf6823cc2237e8868dcb30666ec76ae34157049042e3cd3251698278ebedf153291026eec7c87ad05c746178a35405f64
+  languageName: node
+  linkType: hard
+
 "string_decoder@npm:^1.3.0":
   version: 1.3.0
   resolution: "string_decoder@npm:1.3.0"
@@ -3655,7 +2773,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"strnum@npm:^2.4.2":
+"strnum@npm:^2.5.1":
   version: 2.5.1
   resolution: "strnum@npm:2.5.1"
   dependencies:
@@ -3664,16 +2782,30 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^7.5.7":
-  version: 7.5.22
-  resolution: "tar@npm:7.5.22"
+"tar-stream@npm:3.1.7":
+  version: 3.1.7
+  resolution: "tar-stream@npm:3.1.7"
   dependencies:
-    "@isaacs/fs-minipass": "npm:^4.0.0"
-    chownr: "npm:^3.0.0"
-    minipass: "npm:^7.1.2"
-    minizlib: "npm:^3.1.0"
-    yallist: "npm:^5.0.0"
-  checksum: 10c0/1311f6be85a8157ac4c9147bae43e13923d2a1aae15e4aa1bd5239e4e03d2cf53cfe103dde7f35832fbb4c938b042856bc8e9a0afd29abd05e2d1608788c4fea
+    b4a: "npm:^1.6.4"
+    fast-fifo: "npm:^1.2.0"
+    streamx: "npm:^2.15.0"
+  checksum: 10c0/a09199d21f8714bd729993ac49b6c8efcb808b544b89f23378ad6ffff6d1cb540878614ba9d4cfec11a64ef39e1a6f009a5398371491eb1fda606ffc7f70f718
+  languageName: node
+  linkType: hard
+
+"tar@npm:~8.0.2":
+  version: 8.0.5
+  resolution: "tar@npm:8.0.5"
+  checksum: 10c0/7cd9daf67c4e0892122205185dc76bed338f0c7fde888d87fbb4be3a77dc7ef063eefbf7600da92d12373f0da5d570296ededf201573e09721d83cb225067fc3
+  languageName: node
+  linkType: hard
+
+"text-decoder@npm:^1.1.0":
+  version: 1.2.7
+  resolution: "text-decoder@npm:1.2.7"
+  dependencies:
+    b4a: "npm:^1.6.4"
+  checksum: 10c0/929938ed154fbadb660a7f3d1aca30b7e53649a731af7583168fcfba0c158046325d35d945926e2a512bb62d1a49a7818151c987ea38b48853f01e1615722fc5
   languageName: node
   linkType: hard
 
@@ -3722,10 +2854,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"uc.micro@npm:^2.0.0, uc.micro@npm:^2.1.0":
-  version: 2.1.0
-  resolution: "uc.micro@npm:2.1.0"
-  checksum: 10c0/8862eddb412dda76f15db8ad1c640ccc2f47cdf8252a4a30be908d535602c8d33f9855dfcccb8b8837855c1ce1eaa563f7fa7ebe3c98fd0794351aab9b9c55fa
+"uc.micro@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "uc.micro@npm:3.0.0"
+  checksum: 10c0/891907f5a389cdd48c5bad1a5516242a6db3a700620765b5bfe8b117a5632ccd276177382b0bd37aac85b56c90577840038cdd54f437dfbc30714cd2086a637a
   languageName: node
   linkType: hard
 
@@ -3749,22 +2881,6 @@ __metadata:
   version: 8.12.3
   resolution: "undici@npm:8.12.3"
   checksum: 10c0/714919e62b4160eea195fb35c7f5c4907235741e47bfde8a014ac58f6d24df13434e23400d7f48e2c455fd2b259d27f07fce514f04a5b4e99936ba62cbc4bb71
-  languageName: node
-  linkType: hard
-
-"unicorn-magic@npm:^0.3.0":
-  version: 0.3.0
-  resolution: "unicorn-magic@npm:0.3.0"
-  checksum: 10c0/0a32a997d6c15f1c2a077a15b1c4ca6f268d574cf5b8975e778bb98e6f8db4ef4e86dfcae4e158cd4c7e38fb4dd383b93b13eefddc7f178dea13d3ac8a603271
-  languageName: node
-  linkType: hard
-
-"use-debounce@npm:^10.0.4, use-debounce@npm:^10.0.6":
-  version: 10.1.1
-  resolution: "use-debounce@npm:10.1.1"
-  peerDependencies:
-    react: "*"
-  checksum: 10c0/0d1b2ff16447651c92ef444be3b7e29608e229c169a90e7cbd1ef13775475734b0910eaf01f2f64dc9f2b1d5dd8cf03042c5a09e230c9bb2ee148a18b5bba074
   languageName: node
   linkType: hard
 
@@ -3962,14 +3078,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yallist@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "yallist@npm:5.0.0"
-  checksum: 10c0/a499c81ce6d4a1d260d4ea0f6d49ab4da09681e32c3f0472dee16667ed69d01dae63a3b81745a24bd78476ec4fcf856114cb4896ace738e01da34b2c42235416
-  languageName: node
-  linkType: hard
-
-"yaml@npm:^2.8.1, yaml@npm:^2.8.3":
+"yaml@npm:^2.9.1":
   version: 2.9.1
   resolution: "yaml@npm:2.9.1"
   bin:
@@ -3978,14 +3087,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yocto-queue@npm:^1.0.0, yocto-queue@npm:^1.2.1":
+"yocto-queue@npm:^1.2.1":
   version: 1.2.2
   resolution: "yocto-queue@npm:1.2.2"
   checksum: 10c0/36d4793e9cf7060f9da543baf67c55e354f4862c8d3d34de1a1b1d7c382d44171315cc54abf84d8900b8113d742b830108a1434f4898fb244f9b7e8426d4b8f5
   languageName: node
   linkType: hard
 
-"yoctocolors@npm:^2, yoctocolors@npm:^2.1.2":
+"yoctocolors@npm:^2.2.0":
   version: 2.2.0
   resolution: "yoctocolors@npm:2.2.0"
   checksum: 10c0/ca179aa83401aa0711f268fda38145a44c828e612a5f5265439efb5796cd63c46ca6b786bae3b74c75440a48518c36b5b23cba7fbb76ea8af5a9f85f830a5754
