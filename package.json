@@ -41,10 +41,6 @@
     }
   },
   "resolutions": {
-    "@allurereport/plugin-awesome@3.33.0": "file:./vendor/allure/allurereport-plugin-awesome-3.33.0.tgz",
-    "@allurereport/plugin-classic@3.33.0": "file:./vendor/allure/allurereport-plugin-classic-3.33.0.tgz",
-    "@allurereport/plugin-dashboard@3.33.0": "file:./vendor/allure/allurereport-plugin-dashboard-3.33.0.tgz",
-    "@allurereport/summary@3.33.0": "file:./vendor/allure/allurereport-summary-3.33.0.tgz",
     "@vitest/mocker@>=2.1.0-beta.7 <4.1.12": "^4.1.12",
     "adm-zip@<0.6.0": "0.6.0",
     "adm-zip@<0.6.1": "^0.6.1",
