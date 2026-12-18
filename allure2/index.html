@@ -2,15 +2,11 @@
 <html dir="ltr" lang="en">
 <head>
     <meta charset="utf-8">
+    <meta name="allure-report-uuid" content="d07be1e8-23cd-4717-adf3-6045637d7f48">
     <title>Allure 2</title>
-    <link rel="stylesheet" type="text/css" href="styles-aa1ab4909f318c34044b.css">
-<link rel="icon" href="411d15fc5bb62472eea6ead4fb276ca9.ico">
-    <script>
-      window.allureReportOptions = {"reportName":"Allure 2","reportLanguage":"en","createdAt":1796398730539};
-    </script>
+    
 </head>
 <body>
-    <svg id="__SVG_SPRITE_NODE__" aria-hidden="true" style="position: absolute; width: 0; height: 0"></svg>
     <div id="alert"></div>
     <div id="content">
         <span class="spinner">
@@ -18,11 +14,23 @@
         </span>
     </div>
     <div id="popup"></div>
-    <script   src="app-fb0942f23106767a264c.js"></script>
+    <script>
+      window.__allureCoreLoaded = new Promise(function (resolve, reject) {
+        window.__allureResolveCoreLoaded = resolve;
+        window.__allureRejectCoreLoaded = reject;
+      });
+    </script>
+    <script   src="assets/index-D2pk6gQP.js"></script>
+    <script>
+      if (typeof window.__allureResolveCoreLoaded === "function") {
+        window.__allureResolveCoreLoaded([]);
+      }
+    </script>
     
     <script>
-      const { origin, pathname } = window.location; 
-      const url = new URL(pathname, origin);
+      const url = new URL(window.location.href);
+      url.search = "";
+      url.hash = "";
       const baseEl = document.createElement("base");
       
       baseEl.href = url.toString();
@@ -30,22 +38,20 @@
       window.document.head.appendChild(baseEl);
     </script>
   
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LNDJ3J7WT0"></script>
+    <script>
+      window.allureReportOptions = {"overviewHref":"../index.html"}
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FVWC4GKEYS"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-        gtag('config', 'G-LNDJ3J7WT0', {
-          'allureVersion': '3.16.0',
-          'report':'classic',
-          'reportUuid': '3d3b1a3b-4cd4-483a-b148-3bae31222adc',
-          'single_file': 'false'
+        gtag('config', 'G-FVWC4GKEYS', {
+          'allureVersion': '3.33.0',
+          'reportUuid': 'd07be1e8-23cd-4717-adf3-6045637d7f48',
+          'single_file': false
         });
     </script>
-    
-      <script async>
-        window.allureReportDataReady = true;
-      </script>
     
 </body>
 </html>

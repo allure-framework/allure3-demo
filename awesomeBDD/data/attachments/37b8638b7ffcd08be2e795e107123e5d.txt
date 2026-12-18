@@ -1,0 +1,369 @@
+Downloading Chrome for Testing 148.0.7778.96 (playwright chromium v1223)[2m from https://cdn.playwright.dev/builds/cft/148.0.7778.96/mac-arm64/chrome-mac-arm64.zip[22m
+|                                                                                |   0% of 169.2 MiB
+|■■■■■■■■                                                                        |  10% of 169.2 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 169.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 169.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 169.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 169.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 169.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 169.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 169.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 169.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 169.2 MiB
+Chrome for Testing 148.0.7778.96 (playwright chromium v1223) downloaded to /Users/runner/Library/Caches/ms-playwright/chromium-1223
+Downloading FFmpeg (playwright ffmpeg v1011)[2m from https://cdn.playwright.dev/dbazure/download/playwright/builds/ffmpeg/1011/ffmpeg-mac-arm64.zip[22m
+|                                                                                |   1% of 1 MiB
+|■■■■■■■■                                                                        |  10% of 1 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  51% of 1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  91% of 1 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 1 MiB
+FFmpeg (playwright ffmpeg v1011) downloaded to /Users/runner/Library/Caches/ms-playwright/ffmpeg-1011
+Downloading Chrome Headless Shell 148.0.7778.96 (playwright chromium-headless-shell v1223)[2m from https://cdn.playwright.dev/builds/cft/148.0.7778.96/mac-arm64/chrome-headless-shell-mac-arm64.zip[22m
+|                                                                                |   0% of 92.4 MiB
+|■■■■■■■■                                                                        |  10% of 92.4 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 92.4 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 92.4 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 92.4 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 92.4 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 92.4 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 92.4 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 92.4 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 92.4 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 92.4 MiB
+Chrome Headless Shell 148.0.7778.96 (playwright chromium-headless-shell v1223) downloaded to /Users/runner/Library/Caches/ms-playwright/chromium_headless_shell-1223
+Downloading Firefox 150.0.2 (playwright firefox v1522)[2m from https://cdn.playwright.dev/dbazure/download/playwright/builds/firefox/1522/firefox-mac-arm64.zip[22m
+|                                                                                |   0% of 98.2 MiB
+|■■■■■■■■                                                                        |  10% of 98.2 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 98.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 98.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 98.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 98.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 98.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 98.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 98.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 98.2 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 98.2 MiB
+Firefox 150.0.2 (playwright firefox v1522) downloaded to /Users/runner/Library/Caches/ms-playwright/firefox-1522
+Downloading WebKit 26.4 (playwright webkit v2287)[2m from https://cdn.playwright.dev/dbazure/download/playwright/builds/webkit/2287/webkit-mac-15-arm64.zip[22m
+|                                                                                |   0% of 76.7 MiB
+|■■■■■■■■                                                                        |  10% of 76.7 MiB
+|■■■■■■■■■■■■■■■■                                                                |  20% of 76.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■                                                        |  30% of 76.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                                |  40% of 76.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                        |  50% of 76.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                                |  60% of 76.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                        |  70% of 76.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■                |  80% of 76.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■        |  90% of 76.7 MiB
+|■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■| 100% of 76.7 MiB
+WebKit 26.4 (playwright webkit v2287) downloaded to /Users/runner/Library/Caches/ms-playwright/webkit-2287
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m/Users/runner/work/allure3-demo/allure3-demo[39m
+
+ [31m❯[39m test/unit/index.test.ts [2m([22m[2m6 tests[22m[2m | [22m[31m3 failed[39m[2m | [22m[33m1 skipped[39m[2m)[22m[32m 75[2mms[22m[39m
+     [32m✓[39m should pass[32m 1[2mms[22m[39m
+[31m     [31m×[31m should fail[39m[32m 5[2mms[22m[39m
+[31m     [31m×[31m should be broken[39m[32m 1[2mms[22m[39m
+     [2m[90m↓[39m[22m should be skipped[32m 1[2mms[22m[39m
+[31m           [31m×[31m should contain steps (actual/expected)[39m[32m 4[2mms[22m[39m
+     [32m✓[39m should contain different kind of attachments[32m 61[2mms[22m[39m
+
+[2m Test Files [22m [1m[31m1 failed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[31m3 failed[39m[22m[2m | [22m[1m[32m2 passed[39m[22m[2m | [22m[33m1 skipped[39m[90m (6)[39m
+[2m   Start at [22m 12:36:21
+[2m   Duration [22m 560ms[2m (transform 26ms, setup 38ms, import 24ms, tests 75ms, environment 0ms)[22m
+
+
+[2mRunning [22m21[2m tests using [22m1[2m worker[22m
+
+[1A[2K[1/21] [chromium] › test/e2e/home.test.ts:15:5 › home page › theme toggler › should allow to toggle site theme
+[1A[2K[31m  1) [chromium] › test/e2e/home.test.ts:15:5 › home page › theme toggler › should allow to toggle site theme › check theme after first toggle [39m
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoContainClass[2m([22m[32mexpected[39m[2m)[22m failed
+
+    Locator:  locator('html')
+    Expected: [32m"dark"[39m
+    Received: [31m"mac"[39m
+    Timeout:  5000ms
+
+    Call log:
+    [2m  - Expect "toContainClass" with timeout 5000ms[22m
+    [2m  - waiting for locator('html')[22m
+    [2m    14 × locator resolved to <html lang="en" dir="ltr" class="mac">…</html>[22m
+    [2m       - unexpected value "mac"[22m
+
+
+    [0m [90m 28 |[39m         [36mawait[39m homePage[33m.[39mtoggleTheme()[33m;[39m
+     [90m 29 |[39m         [36mawait[39m homePage[33m.[39mscreenshot([32m"Dark theme"[39m)[33m;[39m
+    [31m[1m>[22m[39m[90m 30 |[39m         [36mawait[39m expect(page[33m.[39mlocator([32m"html"[39m))[33m.[39mtoContainClass([32m"dark"[39m)[33m;[39m
+     [90m    |[39m                                            [31m[1m^[22m[39m
+     [90m 31 |[39m       })[33m;[39m
+     [90m 32 |[39m
+     [90m 33 |[39m       [36mawait[39m step([32m"check theme after second toggle"[39m[33m,[39m [36masync[39m () [33m=>[39m {[0m
+    [2m    at /Users/runner/work/allure3-demo/allure3-demo/test/e2e/home.test.ts:30:44[22m
+
+[2m    attachment #8: [1mscreenshot[2m (image/png) [2m──────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/home-home-page-theme-toggl-7538d--allow-to-toggle-site-theme-chromium/test-failed-1.png[22m
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+[2m    Error Context: test-results/home-home-page-theme-toggl-7538d--allow-to-toggle-site-theme-chromium/error-context.md[22m
+
+[2m    attachment #10: [1mtrace[2m (application/zip) [2m────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/home-home-page-theme-toggl-7538d--allow-to-toggle-site-theme-chromium/trace.zip[22m
+[2m    Usage:[22m
+
+[2m        yarn playwright show-trace test-results/home-home-page-theme-toggl-7538d--allow-to-toggle-site-theme-chromium/trace.zip[22m
+
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+
+[1A[2K[2/21] [chromium] › test/e2e/start.test.ts:27:5 › js › "Playwright"
+
+[1A[2K[31m  2) [chromium] › test/e2e/start.test.ts:27:5 › js › "Playwright" [2m──────────────────────────────────[22m[39m
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: page.waitForEvent: Test timeout of 30000ms exceeded.
+    =========================== logs ===========================
+    waiting for event "download"
+    ============================================================
+
+    [90m   at [39mpageObjects/start.ts:125
+
+    [0m [90m 123 |[39m
+     [90m 124 |[39m       [36mtry[39m {
+    [31m[1m>[22m[39m[90m 125 |[39m         [36mconst[39m downloadPromise [33m=[39m [36mthis[39m[33m.[39mpage[33m.[39mwaitForEvent([32m"download"[39m)[33m;[39m
+     [90m     |[39m                                           [31m[1m^[22m[39m
+     [90m 126 |[39m
+     [90m 127 |[39m         [36mawait[39m [36mthis[39m[33m.[39mpage[33m.[39mgetByText([32m"Download .zip"[39m)[33m.[39mclick()[33m;[39m
+     [90m 128 |[39m         [90m// dirty hack because sometime download finishes before the download promise is able to be resolved[39m[0m
+    [2m    at StartPage.checkTestDataSets (/Users/runner/work/allure3-demo/allure3-demo/test/e2e/pageObjects/start.ts:125:43)[22m
+    [2m    at /Users/runner/work/allure3-demo/allure3-demo/test/e2e/start.test.ts:40:7[22m
+
+[2m    attachment #6: [1mscreenshot[2m (image/png) [2m──────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-js-Playwright--chromium/test-failed-1.png[22m
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+[2m    Error Context: test-results/start-js-Playwright--chromium/error-context.md[22m
+
+[2m    attachment #8: [1mtrace[2m (application/zip) [2m─────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-js-Playwright--chromium/trace.zip[22m
+[2m    Usage:[22m
+
+[2m        yarn playwright show-trace test-results/start-js-Playwright--chromium/trace.zip[22m
+
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+
+[1A[2K[3/21] [chromium] › test/e2e/start.test.ts:57:5 › ts › "Playwright"
+[1A[2K[4/21] [chromium] › test/e2e/start.test.ts:82:5 › kotlin › "JUnit5"
+[1A[2K[5/21] [chromium] › test/e2e/start.test.ts:104:5 › php › "PHPUnit"
+
+[1A[2K[31m  3) [chromium] › test/e2e/start.test.ts:104:5 › php › "PHPUnit" [2m───────────────────────────────────[22m[39m
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: page.waitForEvent: Test timeout of 30000ms exceeded.
+    =========================== logs ===========================
+    waiting for event "download"
+    ============================================================
+
+    [90m   at [39mpageObjects/start.ts:125
+
+    [0m [90m 123 |[39m
+     [90m 124 |[39m       [36mtry[39m {
+    [31m[1m>[22m[39m[90m 125 |[39m         [36mconst[39m downloadPromise [33m=[39m [36mthis[39m[33m.[39mpage[33m.[39mwaitForEvent([32m"download"[39m)[33m;[39m
+     [90m     |[39m                                           [31m[1m^[22m[39m
+     [90m 126 |[39m
+     [90m 127 |[39m         [36mawait[39m [36mthis[39m[33m.[39mpage[33m.[39mgetByText([32m"Download .zip"[39m)[33m.[39mclick()[33m;[39m
+     [90m 128 |[39m         [90m// dirty hack because sometime download finishes before the download promise is able to be resolved[39m[0m
+    [2m    at StartPage.checkTestDataSets (/Users/runner/work/allure3-demo/allure3-demo/test/e2e/pageObjects/start.ts:125:43)[22m
+    [2m    at /Users/runner/work/allure3-demo/allure3-demo/test/e2e/start.test.ts:116:7[22m
+
+[2m    attachment #5: [1mscreenshot[2m (image/png) [2m──────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-php-PHPUnit--chromium/test-failed-1.png[22m
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+[2m    Error Context: test-results/start-php-PHPUnit--chromium/error-context.md[22m
+
+[2m    attachment #7: [1mtrace[2m (application/zip) [2m─────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-php-PHPUnit--chromium/trace.zip[22m
+[2m    Usage:[22m
+
+[2m        yarn playwright show-trace test-results/start-php-PHPUnit--chromium/trace.zip[22m
+
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+
+[1A[2K[6/21] [chromium] › test/e2e/start.test.ts:131:5 › java › "JUnit5"
+[1A[2K[7/21] [chromium] › test/e2e/start.test.ts:156:5 › csharp › "NUnit"
+[1A[2K[8/21] [firefox] › test/e2e/home.test.ts:15:5 › home page › theme toggler › should allow to toggle site theme
+[1A[2K[9/21] [firefox] › test/e2e/start.test.ts:27:5 › js › "Playwright"
+[1A[2K[10/21] [firefox] › test/e2e/start.test.ts:57:5 › ts › "Playwright"
+[1A[2K[11/21] [firefox] › test/e2e/start.test.ts:82:5 › kotlin › "JUnit5"
+[1A[2K[12/21] [firefox] › test/e2e/start.test.ts:104:5 › php › "PHPUnit"
+
+[1A[2K[31m  4) [firefox] › test/e2e/start.test.ts:104:5 › php › "PHPUnit" [2m────────────────────────────────────[22m[39m
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: page.waitForEvent: Test timeout of 30000ms exceeded.
+    =========================== logs ===========================
+    waiting for event "download"
+    ============================================================
+
+    [90m   at [39mpageObjects/start.ts:125
+
+    [0m [90m 123 |[39m
+     [90m 124 |[39m       [36mtry[39m {
+    [31m[1m>[22m[39m[90m 125 |[39m         [36mconst[39m downloadPromise [33m=[39m [36mthis[39m[33m.[39mpage[33m.[39mwaitForEvent([32m"download"[39m)[33m;[39m
+     [90m     |[39m                                           [31m[1m^[22m[39m
+     [90m 126 |[39m
+     [90m 127 |[39m         [36mawait[39m [36mthis[39m[33m.[39mpage[33m.[39mgetByText([32m"Download .zip"[39m)[33m.[39mclick()[33m;[39m
+     [90m 128 |[39m         [90m// dirty hack because sometime download finishes before the download promise is able to be resolved[39m[0m
+    [2m    at StartPage.checkTestDataSets (/Users/runner/work/allure3-demo/allure3-demo/test/e2e/pageObjects/start.ts:125:43)[22m
+    [2m    at /Users/runner/work/allure3-demo/allure3-demo/test/e2e/start.test.ts:116:7[22m
+
+[2m    attachment #5: [1mscreenshot[2m (image/png) [2m──────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-php-PHPUnit--firefox/test-failed-1.png[22m
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+[2m    Error Context: test-results/start-php-PHPUnit--firefox/error-context.md[22m
+
+[2m    attachment #7: [1mtrace[2m (application/zip) [2m─────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-php-PHPUnit--firefox/trace.zip[22m
+[2m    Usage:[22m
+
+[2m        yarn playwright show-trace test-results/start-php-PHPUnit--firefox/trace.zip[22m
+
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+
+[1A[2K[13/21] [firefox] › test/e2e/start.test.ts:131:5 › java › "JUnit5"
+[1A[2K[31m  5) [firefox] › test/e2e/start.test.ts:131:5 › java › "JUnit5" [2m────────────────────────────────────[22m[39m
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: page.goto: Test timeout of 30000ms exceeded.
+    Call log:
+    [2m  - navigating to "https://allurereport.org/start", waiting until "load"[22m
+
+
+    [0m [90m 135 |[39m       [36mawait[39m label([32m"env"[39m[33m,[39m browserName)[33m;[39m
+     [90m 136 |[39m
+    [31m[1m>[22m[39m[90m 137 |[39m       [36mawait[39m page[33m.[39mgoto([32m"/start"[39m)[33m;[39m
+     [90m     |[39m                  [31m[1m^[22m[39m
+     [90m 138 |[39m       [36mawait[39m page[33m.[39mgetByText([32m"Java"[39m[33m,[39m { exact[33m:[39m [36mtrue[39m })[33m.[39mclick({ force[33m:[39m [36mtrue[39m })[33m;[39m
+     [90m 139 |[39m       [36mawait[39m page[33m.[39mgetByText(framework[33m,[39m { exact[33m:[39m [36mtrue[39m })[33m.[39mclick({ force[33m:[39m [36mtrue[39m })[33m;[39m
+     [90m 140 |[39m[0m
+    [2m    at /Users/runner/work/allure3-demo/allure3-demo/test/e2e/start.test.ts:137:18[22m
+
+[2m    attachment #5: [1mscreenshot[2m (image/png) [2m──────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-java-JUnit5--firefox/test-failed-1.png[22m
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+[2m    Error Context: test-results/start-java-JUnit5--firefox/error-context.md[22m
+
+[2m    attachment #7: [1mtrace[2m (application/zip) [2m─────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-java-JUnit5--firefox/trace.zip[22m
+[2m    Usage:[22m
+
+[2m        yarn playwright show-trace test-results/start-java-JUnit5--firefox/trace.zip[22m
+
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+
+[1A[2K[14/21] [firefox] › test/e2e/start.test.ts:156:5 › csharp › "NUnit"
+[1A[2K[31m  6) [firefox] › test/e2e/start.test.ts:156:5 › csharp › "NUnit" [2m───────────────────────────────────[22m[39m
+
+    [31mTest timeout of 30000ms exceeded while running "beforeEach" hook.[39m
+
+    [0m [90m  5 |[39m [36mlet[39m startPage[33m:[39m [33mStartPage[39m[33m;[39m
+     [90m  6 |[39m
+    [31m[1m>[22m[39m[90m  7 |[39m test[33m.[39mbeforeEach([36masync[39m ({ page }) [33m=>[39m {
+     [90m    |[39m      [31m[1m^[22m[39m
+     [90m  8 |[39m   startPage [33m=[39m [36mnew[39m [33mStartPage[39m(page)[33m;[39m
+     [90m  9 |[39m
+     [90m 10 |[39m   [36mawait[39m page[33m.[39mgoto([32m"/start"[39m)[33m;[39m[0m
+    [2m    at /Users/runner/work/allure3-demo/allure3-demo/test/e2e/start.test.ts:7:6[22m
+
+    Error: page.goto: Test timeout of 30000ms exceeded.
+    Call log:
+    [2m  - navigating to "https://allurereport.org/start", waiting until "load"[22m
+
+
+    [0m [90m  8 |[39m   startPage [33m=[39m [36mnew[39m [33mStartPage[39m(page)[33m;[39m
+     [90m  9 |[39m
+    [31m[1m>[22m[39m[90m 10 |[39m   [36mawait[39m page[33m.[39mgoto([32m"/start"[39m)[33m;[39m
+     [90m    |[39m              [31m[1m^[22m[39m
+     [90m 11 |[39m })[33m;[39m
+     [90m 12 |[39m
+     [90m 13 |[39m test[33m.[39mdescribe([32m"js"[39m[33m,[39m () [33m=>[39m {[0m
+    [2m    at /Users/runner/work/allure3-demo/allure3-demo/test/e2e/start.test.ts:10:14[22m
+
+[2m    Error Context: test-results/start-csharp-NUnit--firefox/error-context.md[22m
+
+[2m    attachment #2: [1mtrace[2m (application/zip) [2m─────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-csharp-NUnit--firefox/trace.zip[22m
+[2m    Usage:[22m
+
+[2m        yarn playwright show-trace test-results/start-csharp-NUnit--firefox/trace.zip[22m
+
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+
+[1A[2K[15/21] [safari] › test/e2e/home.test.ts:15:5 › home page › theme toggler › should allow to toggle site theme
+[1A[2K[16/21] [safari] › test/e2e/start.test.ts:27:5 › js › "Playwright"
+[1A[2K[17/21] [safari] › test/e2e/start.test.ts:57:5 › ts › "Playwright"
+[1A[2K[18/21] [safari] › test/e2e/start.test.ts:82:5 › kotlin › "JUnit5"
+[1A[2K[19/21] [safari] › test/e2e/start.test.ts:104:5 › php › "PHPUnit"
+[1A[2K[31m  7) [safari] › test/e2e/start.test.ts:104:5 › php › "PHPUnit" [2m─────────────────────────────────────[22m[39m
+
+    [31mTest timeout of 30000ms exceeded.[39m
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+    [2m  - waiting for getByText('PHPUnit', { exact: true })[22m
+
+
+    [0m [90m 110 |[39m       [36mawait[39m page[33m.[39mgoto([32m"/start"[39m)[33m;[39m
+     [90m 111 |[39m       [36mawait[39m page[33m.[39mgetByText([32m"PHP"[39m)[33m.[39mclick({ force[33m:[39m [36mtrue[39m })[33m;[39m
+    [31m[1m>[22m[39m[90m 112 |[39m       [36mawait[39m page[33m.[39mgetByText(framework[33m,[39m { exact[33m:[39m [36mtrue[39m })[33m.[39mclick({ force[33m:[39m [36mtrue[39m })[33m;[39m
+     [90m     |[39m                                                        [31m[1m^[22m[39m
+     [90m 113 |[39m
+     [90m 114 |[39m       [36mconst[39m dataSets [33m=[39m [36mawait[39m startPage[33m.[39mgetTestDataSets(page)[33m;[39m
+     [90m 115 |[39m[0m
+    [2m    at /Users/runner/work/allure3-demo/allure3-demo/test/e2e/start.test.ts:112:56[22m
+
+[2m    attachment #5: [1mscreenshot[2m (image/png) [2m──────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-php-PHPUnit--safari/test-failed-1.png[22m
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+[2m    Error Context: test-results/start-php-PHPUnit--safari/error-context.md[22m
+
+[2m    attachment #7: [1mtrace[2m (application/zip) [2m─────────────────────────────────────────────────────────[2m[22m
+[2m    test-results/start-php-PHPUnit--safari/trace.zip[22m
+[2m    Usage:[22m
+
+[2m        yarn playwright show-trace test-results/start-php-PHPUnit--safari/trace.zip[22m
+
+[2m    [2m────────────────────────────────────────────────────────────────────────────────────────────────[2m[22m
+
+
+[1A[2K[20/21] [safari] › test/e2e/start.test.ts:131:5 › java › "JUnit5"
+[1A[2K[21/21] [safari] › test/e2e/start.test.ts:156:5 › csharp › "NUnit"
+[1A[2K[31m  7 failed[39m
+[31m    [chromium] › test/e2e/home.test.ts:15:5 › home page › theme toggler › should allow to toggle site theme [39m
+[31m    [chromium] › test/e2e/start.test.ts:27:5 › js › "Playwright" [2m───────────────────────────────────[22m[39m
+[31m    [chromium] › test/e2e/start.test.ts:104:5 › php › "PHPUnit" [2m────────────────────────────────────[22m[39m
+[31m    [firefox] › test/e2e/start.test.ts:104:5 › php › "PHPUnit" [2m─────────────────────────────────────[22m[39m
+[31m    [firefox] › test/e2e/start.test.ts:131:5 › java › "JUnit5" [2m─────────────────────────────────────[22m[39m
+[31m    [firefox] › test/e2e/start.test.ts:156:5 › csharp › "NUnit" [2m────────────────────────────────────[22m[39m
+[31m    [safari] › test/e2e/start.test.ts:104:5 › php › "PHPUnit" [2m──────────────────────────────────────[22m[39m
+[32m  14 passed[39m[2m (6.4m)[22m

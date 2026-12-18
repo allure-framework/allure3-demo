@@ -1,1 +1,1 @@
-[]
+[{"name":"os_platform","values":["darwin"]},{"name":"os_release","values":["25.6.0"]},{"name":"os_version","values":["Darwin Kernel Version 25.6.0: Mon Oct 12 00:39:04 PDT 2026; root:xnu-12377.161.15.701.48~2/RELEASE_ARM64_VMAPPLE"]},{"name":"node_version","values":["v24.23.0"]}]
